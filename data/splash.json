@@ -1,0 +1,211 @@
+{
+ "_note": "T75, T76: the title's splash for each link (`?for=`), the text key of the game's name shown over it (T79), and the shot the core poses for recording it (tools/splash/). Places are millimetres on the ground, the hero at the middle with his back to the camera; every body and person faces the hero.",
+ "duration_ms": 6000,
+ "splashes": [
+  {
+   "link": "",
+   "title": "title",
+   "motion": "art/splash.mp4",
+   "still": "art/splash-still.webp",
+   "camera": {
+    "eye_mm": [
+     -500,
+     1600,
+     9000
+    ],
+    "look_mm": [
+     -500,
+     2100,
+     0
+    ],
+    "fov_deg": 30
+   },
+   "bodies": [
+    {
+     "kind": "pup",
+     "at_mm": [
+      -1300,
+      0,
+      700
+     ]
+    },
+    {
+     "kind": "large_dog",
+     "at_mm": [
+      2400,
+      0,
+      -600
+     ]
+    }
+   ],
+   "people": []
+  },
+  {
+   "link": "raycoon",
+   "title": "title_raycoon",
+   "motion": "art/splash-raycoon.mp4",
+   "still": "art/splash-raycoon-still.webp",
+   "camera": {
+    "eye_mm": [
+     0,
+     2600,
+     14000
+    ],
+    "look_mm": [
+     0,
+     2600,
+     0
+    ],
+    "fov_deg": 30
+   },
+   "bodies": [
+    {
+     "kind": "swarm_mother",
+     "at_mm": [
+      7000,
+      0,
+      -6500
+     ]
+    },
+    {
+     "kind": "keeper",
+     "at_mm": [
+      -5500,
+      0,
+      -4500
+     ]
+    },
+    {
+     "kind": "brute",
+     "at_mm": [
+      -3000,
+      0,
+      -2600
+     ]
+    },
+    {
+     "kind": "warden",
+     "at_mm": [
+      3000,
+      0,
+      -2600
+     ]
+    },
+    {
+     "kind": "caster",
+     "at_mm": [
+      -1400,
+      0,
+      -3000
+     ]
+    },
+    {
+     "kind": "dog",
+     "at_mm": [
+      -800,
+      0,
+      -3400
+     ]
+    },
+    {
+     "kind": "scout",
+     "at_mm": [
+      1500,
+      0,
+      -3100
+     ]
+    },
+    {
+     "kind": "beast",
+     "at_mm": [
+      -3400,
+      0,
+      -600
+     ]
+    },
+    {
+     "kind": "stalker",
+     "at_mm": [
+      3400,
+      0,
+      -400
+     ]
+    },
+    {
+     "kind": "hush",
+     "at_mm": [
+      -2600,
+      0,
+      1600
+     ]
+    },
+    {
+     "kind": "drifter",
+     "at_mm": [
+      2600,
+      0,
+      1400
+     ]
+    },
+    {
+     "kind": "burrower",
+     "at_mm": [
+      -1300,
+      0,
+      2600
+     ]
+    },
+    {
+     "kind": "mudfish",
+     "at_mm": [
+      1300,
+      0,
+      2600
+     ]
+    },
+    {
+     "kind": "buried",
+     "at_mm": [
+      0,
+      0,
+      -7500
+     ]
+    }
+   ],
+   "people": [
+    {
+     "model": "person_tamsin",
+     "at_mm": [
+      -4000,
+      0,
+      1000
+     ]
+    },
+    {
+     "model": "person_halvard",
+     "at_mm": [
+      -3600,
+      0,
+      4000
+     ]
+    },
+    {
+     "model": "person_dell",
+     "at_mm": [
+      4000,
+      0,
+      1000
+     ]
+    },
+    {
+     "model": "person_pim",
+     "at_mm": [
+      3600,
+      0,
+      4000
+     ]
+    }
+   ]
+  }
+ ]
+}

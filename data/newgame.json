@@ -1,0 +1,10 @@
+{
+ "_about": "T82 (CS-Q63 A, CS-Q64 A, CS-Q67 A): New Game+. Level 0 is the story; finishing the story at a level (any act-four ending) opens the level above, up to the last listed. Each level scales every enemy kind's health and bite (its bite, its bolts and the blow its stance reflects) by these percents, adds `extra` bodies to each wave (copies of the wave's commonest kind, only when that kind is there at least twice: crates/core/src/game/newgame.rs), and plays each attack's tell (the ticks of its lunge or cast before its first hit window) at `windup_pct` of its speed. On `final.level` and above, the arena with id `final.arena` is fought after Arena 30, before act four's ending; a build without that arena skips it.",
+ "levels": [
+  {"health_pct": 100, "bite_pct": 100, "extra": 0, "windup_pct": 100},
+  {"health_pct": 130, "bite_pct": 125, "extra": 0, "windup_pct": 100},
+  {"health_pct": 160, "bite_pct": 150, "extra": 1, "windup_pct": 100},
+  {"health_pct": 200, "bite_pct": 175, "extra": 2, "windup_pct": 120}
+ ],
+ "final": {"level": 3, "arena": "arena31"}
+}

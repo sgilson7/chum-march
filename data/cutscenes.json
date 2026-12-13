@@ -1,0 +1,174 @@
+{
+ "_about": "T47: the cutscenes, one pair of shots for each story path (an ending and how act three begins), from tools/art/art_cutscenes.py. The ending's own lines play over the first shot, act three's opening and its epilogue over the second. The core moves the camera from 'from' to 'to' ([x %, y %, scale %]) over 'ticks', a straight line, and the page shows the picture so.",
+ "ticks": 480,
+ "paths": {
+  "alone_at_the_light": [
+   {
+    "picture": "art/cutscenes/light_end.png",
+    "from": [
+     0,
+     0,
+     100
+    ],
+    "to": [
+     -4,
+     2,
+     118
+    ]
+   },
+   {
+    "picture": "art/cutscenes/light_open.png",
+    "from": [
+     0,
+     0,
+     112
+    ],
+    "to": [
+     0,
+     -3,
+     100
+    ]
+   }
+  ],
+  "hollow_city": [
+   {
+    "picture": "art/cutscenes/hollow_end.png",
+    "from": [
+     4,
+     0,
+     112
+    ],
+    "to": [
+     -4,
+     0,
+     112
+    ]
+   },
+   {
+    "picture": "art/cutscenes/hollow_open.png",
+    "from": [
+     0,
+     4,
+     125
+    ],
+    "to": [
+     0,
+     -2,
+     105
+    ]
+   }
+  ],
+  "stay_and_clear": [
+   {
+    "picture": "art/cutscenes/clear_end.png",
+    "from": [
+     0,
+     0,
+     100
+    ],
+    "to": [
+     0,
+     -2,
+     115
+    ]
+   },
+   {
+    "picture": "art/cutscenes/clear_open.png",
+    "from": [
+     -3,
+     2,
+     120
+    ],
+    "to": [
+     3,
+     0,
+     108
+    ]
+   }
+  ],
+  "leave_together": [
+   {
+    "picture": "art/cutscenes/ferry_end.png",
+    "from": [
+     5,
+     0,
+     115
+    ],
+    "to": [
+     -5,
+     0,
+     115
+    ]
+   },
+   {
+    "picture": "art/cutscenes/ferry_open.png",
+    "from": [
+     0,
+     0,
+     100
+    ],
+    "to": [
+     -4,
+     0,
+     118
+    ]
+   }
+  ],
+  "shared_shore": [
+   {
+    "picture": "art/cutscenes/shore_end.png",
+    "from": [
+     -4,
+     0,
+     115
+    ],
+    "to": [
+     4,
+     0,
+     115
+    ]
+   },
+   {
+    "picture": "art/cutscenes/shore_open.png",
+    "from": [
+     3,
+     2,
+     118
+    ],
+    "to": [
+     -3,
+     0,
+     105
+    ]
+   }
+  ],
+  "survivor": [
+   {
+    "picture": "art/cutscenes/out_end.png",
+    "from": [
+     0,
+     4,
+     125
+    ],
+    "to": [
+     0,
+     0,
+     100
+    ]
+   },
+   {
+    "picture": "art/cutscenes/out_open.png",
+    "from": [
+     4,
+     0,
+     105
+    ],
+    "to": [
+     -4,
+     -2,
+     120
+    ]
+   }
+  ]
+ }
+}

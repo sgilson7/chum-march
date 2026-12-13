@@ -1,0 +1,8 @@
+{
+ "_about": "T83: Hero select's preview (crates/core/src/game/select.rs). The hero browsed stands at at_mm in the arena behind the menus, playing clip, turning a full turn every turn_ticks (sixty a second), seen by a still camera (millimetres; the look point left of the hero, so the hero stands right of the panel, as Ape Race's ape stands beside its setup panel). A locked look's body, or a locked weapon, is drawn in locked_rgb.",
+ "at_mm": [0, 0, 0],
+ "turn_ticks": 720,
+ "clip": "idle",
+ "locked_rgb": [34, 36, 46],
+ "camera": {"eye_mm": [-1100, 1500, 5400], "look_mm": [-1100, 1000, 0], "fov_deg": 40}
+}

@@ -1,0 +1,7 @@
+{
+ "_about": "The background music: tracks are files under web/ the page plays in turn. Chum March has none: Chum May Cry's tracks were its own permission (CM-15, PLAN 1.6), so none came across, and crates/core/tests/licences.rs fails if one is named without its file and a LICENSES.md row. ship false keeps any track out of a publish.",
+ "tracks": [],
+ "ship": false,
+ "max": 100,
+ "volume": 60
+}

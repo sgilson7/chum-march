@@ -1,0 +1,60 @@
+{
+ "_about": "The scene's light, fog and outline (uniforms). Colours 0-255; other numbers in hundredths. After Protection of the Spheres' look.",
+ "light_dir": [
+  -40,
+  80,
+  35
+ ],
+ "light": [
+  255,
+  236,
+  214
+ ],
+ "ink": [
+  26,
+  22,
+  34
+ ],
+ "ink_back_cm": 8,
+ "_ink_back_cm": "T93: the outline is drawn this far behind its shape, so the lines where a body's own parts meet (closer than this) are hidden and the specks where an outline met a surface face to face are gone; the edge against the sky, the ground or another body stays.",
+ "ink_size": [
+  1,
+  2,
+  4
+ ],
+ "bands": [
+  35,
+  30,
+  70,
+  40
+ ],
+ "ambient": [
+  62,
+  66,
+  78
+ ],
+ "ground": [
+  44,
+  38,
+  34
+ ],
+ "fog_m": [
+  150,
+  14000
+ ],
+ "stripe_count": 24,
+ "_stripe_count": "T93: 24 wales round the leg, not 44: at fight distance 44 were a pixel or two wide and shimmered into noise.",
+ "stripe_brown": [
+  124,
+  86,
+  54
+ ],
+ "camera": {
+  "distance_mm": 6000,
+  "side_mm": 1200,
+  "height_mm": 1500,
+  "fov_deg": 62,
+  "lock_lean_pct": 25
+ },
+ "_camera": "T1: the camera sits up and to the hero's side, a landscape view of the hero, the swing and the dog."
+}

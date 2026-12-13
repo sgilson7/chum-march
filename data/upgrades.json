@@ -1,0 +1,74 @@
+{
+  "heroes": [
+    "trawlerman"
+  ],
+  "hero_levels": {
+    "at": [
+      600,
+      1400,
+      2400,
+      3600,
+      5000,
+      6600,
+      8400,
+      10400,
+      12600
+    ],
+    "max_level": 10
+  },
+  "shared_pct": 150,
+  "upgrades": [
+    {
+      "id": "undertow",
+      "name": "combo.undertow",
+      "tier": 2,
+      "price": 300,
+      "needs": [],
+      "gives": {
+        "string": "undertow"
+      }
+    },
+    {
+      "id": "first_launch",
+      "name": "combo.first_launch",
+      "tier": 2,
+      "price": 400,
+      "needs": [
+        "undertow"
+      ],
+      "gives": {
+        "string": "first_launch"
+      }
+    },
+    {
+      "id": "health_1",
+      "name": "upgrade.health_1",
+      "tier": 2,
+      "price": 250,
+      "needs": [],
+      "gives": {
+        "health": 25
+      }
+    },
+    {
+      "id": "missile_1",
+      "name": "upgrade.missile_1",
+      "tier": 2,
+      "price": 250,
+      "needs": [],
+      "gives": {
+        "missile_pct": 50
+      }
+    },
+    {
+      "id": "health_1_shared",
+      "name": "upgrade.health_1.shared",
+      "shares": "health_1"
+    },
+    {
+      "id": "missile_1_shared",
+      "name": "upgrade.missile_1.shared",
+      "shares": "missile_1"
+    }
+  ]
+}

@@ -1,0 +1,7794 @@
+{
+ "variables": [
+  {
+   "name": "brutality",
+   "min": 0,
+   "max": 6,
+   "start": 0,
+   "doc": "How often the hero has chosen cruelty across the story. +1 after any mission with fight.brutal of 1 or more; saturates at 6; never falls."
+  },
+  {
+   "name": "mercy",
+   "min": 0,
+   "max": 6,
+   "start": 0,
+   "doc": "How often the hero has spared beaten fauna across the story. +1 after any mission with fight.merciful of 1 or more; saturates at 6; never falls."
+  },
+  {
+   "name": "lean",
+   "min": 0,
+   "max": 4,
+   "start": 2,
+   "doc": "Whom the hero sides with: 0 is fully with Halvard, 4 fully with Tamsin. Moved by one step by answers in scenes where at least one of Halvard and Tamsin is present: toward 0 in a scene with only Halvard, toward 4 in a scene with only Tamsin, either way when both are present. 0 and 4 are final: once lean reaches either, nothing moves it again. The arena15 scene sets it to 0 if Tamsin is lost there."
+  },
+  {
+   "name": "evacuees",
+   "min": 0,
+   "max": 3,
+   "start": 2,
+   "doc": "State of the convoy: 3 whole and fast, 2 strained, 1 broken into stragglers, 0 lost. -1 on a lost mission while escorting (arenas 2 to 11); +1 for some answers that spend the hero's time on them. 0 is final: no answer raises it from 0. Fixed from the arena12 scene on."
+  },
+  {
+   "name": "remnant",
+   "min": 0,
+   "max": 3,
+   "start": 2,
+   "doc": "Strength of the Holdouts: 3 holding, 0 broken. -1 on a lost mission fought on their line (arenas 13 to 20); +1 for answers that send the hero to their aid at the convoy's cost. 0 is final: no answer raises it from 0. Fixed after the arena20 scene."
+  },
+  {
+   "name": "pim",
+   "min": 0,
+   "max": 1,
+   "start": 0,
+   "doc": "Whether Pim travels with the hero. Set to 1 only in the arena5 scene; set to 0 if he is sent away with the convoy (arena12 scene) or runs."
+  },
+  {
+   "name": "went",
+   "min": 0,
+   "max": 1,
+   "start": 0,
+   "doc": "The arena12 choice: 1 if the hero chose to go with the convoy toward the docks, 0 if the hero went back into the city. Offered only if evacuees >= 1; stays 0 otherwise. Fixed from the arena12 scene on."
+  },
+  {
+   "name": "allies",
+   "min": 0,
+   "max": 3,
+   "start": 0,
+   "doc": "who answers the final call (act four, ST-Q80)"
+  },
+  {
+   "name": "truth",
+   "min": 0,
+   "max": 2,
+   "start": 0,
+   "doc": "how much you learn of what the light was holding back (act four, ST-Q80, ST-Q84 C)"
+  },
+  {
+   "name": "route",
+   "min": 0,
+   "max": 6,
+   "start": 0,
+   "doc": "the act-three route act two's ending chose, 1 to 6 in data/act3.json's order; 0 before Arena 21"
+  }
+ ],
+ "missions": [
+  {
+   "id": "arena1",
+   "arena": "arena1"
+  },
+  {
+   "id": "arena2",
+   "arena": "arena2"
+  },
+  {
+   "id": "arena3",
+   "arena": "arena3"
+  },
+  {
+   "id": "arena4",
+   "arena": "arena4"
+  },
+  {
+   "id": "arena5",
+   "arena": "arena5"
+  },
+  {
+   "id": "arena6",
+   "arena": "arena6"
+  },
+  {
+   "id": "arena7",
+   "arena": "arena7"
+  },
+  {
+   "id": "arena8",
+   "arena": "arena8"
+  },
+  {
+   "id": "arena9",
+   "arena": "arena9"
+  },
+  {
+   "id": "arena10",
+   "arena": "arena10"
+  },
+  {
+   "id": "arena11",
+   "arena": "arena11"
+  },
+  {
+   "id": "arena12",
+   "arena": "arena12"
+  },
+  {
+   "id": "arena13",
+   "arena": "arena13"
+  },
+  {
+   "id": "arena14",
+   "arena": "arena14"
+  },
+  {
+   "id": "arena15",
+   "arena": "arena15"
+  },
+  {
+   "id": "arena16",
+   "arena": "arena16"
+  },
+  {
+   "id": "arena17",
+   "arena": "arena17"
+  },
+  {
+   "id": "arena18",
+   "arena": "arena18"
+  },
+  {
+   "id": "arena19",
+   "arena": "arena19"
+  },
+  {
+   "id": "arena20",
+   "arena": "arena20"
+  },
+  {
+   "id": "arena21",
+   "arena": "arena21",
+   "can_lose": false
+  },
+  {
+   "id": "arena22",
+   "arena": "arena22"
+  },
+  {
+   "id": "arena23",
+   "arena": "arena23"
+  },
+  {
+   "id": "arena24",
+   "arena": "arena24"
+  },
+  {
+   "id": "arena25",
+   "arena": "arena25"
+  },
+  {
+   "id": "arena26",
+   "arena": "arena26"
+  },
+  {
+   "id": "arena27",
+   "arena": "arena27"
+  },
+  {
+   "id": "arena28",
+   "arena": "arena28"
+  },
+  {
+   "id": "arena29",
+   "arena": "arena29"
+  },
+  {
+   "id": "arena30",
+   "arena": "arena30",
+   "can_lose": false
+  }
+ ],
+ "scenes": [
+  {
+   "id": "arena1.won.dell",
+   "mission": "arena1",
+   "outcome": "won",
+   "when": "evacuees >= 1",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The pup lies in the gutter outside your building. You can still feel the tool humming in your hand."
+    },
+    {
+     "speaker": "dell",
+     "text": "Are you hurt? Good, you're on your feet. Help me get a head count for the block."
+    },
+    {
+     "speaker": "dell",
+     "text": "Pack what you can carry. Leave anything that needs a freezer."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Help check the neighbouring flats.",
+     "when": "true",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Ask Dell what happened at the wall.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena1.lost.dell",
+   "mission": "arena1",
+   "outcome": "lost",
+   "when": "evacuees >= 1",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The pup darts in for another bite before running off. Blood runs down your arm."
+    },
+    {
+     "speaker": "dell",
+     "text": "Sit on the step. There should be bandages in aisle two. I'll see what's left."
+    },
+    {
+     "speaker": "dell",
+     "text": "Once you're patched up, we'll count everyone. We're getting out of here together."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena2.won.wait",
+   "mission": "arena2",
+   "outcome": "won",
+   "when": "evacuees >= 1",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "dell",
+     "text": "Thirty-one. We're three short. Has anyone seen the family from upstairs?"
+    },
+    {
+     "speaker": "convoy",
+     "text": "We're out in the open! Give them five minutes, they've got a baby! Then somebody needs to fetch them!"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Turn back for the missing family.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": 1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Keep going. They'll know where to find us.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena2.lost.dell",
+   "mission": "arena2",
+   "outcome": "lost",
+   "when": "evacuees >= 1",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The third dog slips past you into the crowd. It bites two people, and one can no longer walk."
+    },
+    {
+     "speaker": "dell",
+     "text": "Let's hear a head count. Twenty-eight, twenty-nine... keep going."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Put the bags down! Does anyone have bandages? We've got to keep moving!"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Carry the person who can't walk.",
+     "when": "true",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Move to the front of the group.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena3.finished",
+   "mission": "arena3",
+   "outcome": "won",
+   "when": "fight.brutal >= 1 and evacuees >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The big dog goes still. You hear someone behind you breathe out."
+    },
+    {
+     "speaker": "dell",
+     "text": "All right. We can get everyone past it now."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Are you sure it's dead? Can we get out of here before the others turn up?"
+    },
+    {
+     "speaker": "dell",
+     "text": "We've got people falling behind. Would you walk with them, or go ahead and check the road?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Walk at the back with the stragglers.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": 1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Go ahead and clear the way.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena3.spared",
+   "mission": "arena3",
+   "outcome": "won",
+   "when": "fight.merciful >= 1 and evacuees >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The big dog limps between two vans and out of sight. For a moment you hear no voices behind you."
+    },
+    {
+     "speaker": "dell",
+     "text": "Let it go. We'll take everyone round the other side of those vans."
+    },
+    {
+     "speaker": "convoy",
+     "text": "What if it comes back? Look at its leg! Come on, we need to go!"
+    },
+    {
+     "speaker": "dell",
+     "text": "We've got people falling behind. Would you walk with them, or go ahead and check the road?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Walk at the back with the stragglers.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": 1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Go ahead and clear the way.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena3.lost.dell",
+   "mission": "arena3",
+   "outcome": "lost",
+   "when": "evacuees >= 1",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The big dog barges past you into the crowd, then bounds off down the road."
+    },
+    {
+     "speaker": "dell",
+     "text": "Forget the cart. If you can walk, get up. Raise a hand if you're hurt."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena3.fallback",
+   "mission": "arena3",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You follow the road beyond the fight. Smoke hangs above the roofs."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena4.spared",
+   "mission": "arena4",
+   "outcome": "won",
+   "when": "fight.merciful >= 1 and lean <= 3 and remnant >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Soldiers step out from behind an overturned bus. Their officer follows the limping dog with her eyes."
+    },
+    {
+     "speaker": "halvard",
+     "text": "You should have finished it."
+    },
+    {
+     "speaker": "halvard",
+     "text": "It knows this road now. It'll be back by tonight."
+    },
+    {
+     "speaker": "remnant",
+     "text": "And we'll have to fight it when it comes back."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Next time I'll finish them all.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'd already stopped it from attacking.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena4.finished",
+   "mission": "arena4",
+   "outcome": "won",
+   "when": "fight.brutal >= 1 and lean <= 3 and remnant >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Soldiers emerge from behind an overturned bus and inspect the dogs lying at your feet."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Good work. Those won't trouble us again."
+    },
+    {
+     "speaker": "remnant",
+     "text": "You've got a decent swing for a civilian."
+    },
+    {
+     "speaker": "halvard",
+     "text": "We're holding this road as far as the inner wall. I could use you on the line."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Where do you need me?",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I need to stay with my neighbours.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena4.lost.halvard",
+   "mission": "arena4",
+   "outcome": "lost",
+   "when": "lean <= 3 and remnant >= 1",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The Holdouts fill the opening in your defence, too late to stop the dogs reaching the people behind you."
+    },
+    {
+     "speaker": "halvard",
+     "text": "You were holding the wrong corner."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Take a position with us next time. We cover each other's gaps."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll fight alongside you next time.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'll stay with my own people next time.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena4.fallback",
+   "mission": "arena4",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You see soldiers in torn uniforms holding the road with blades and salvaged car doors."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena5.spared",
+   "mission": "arena5",
+   "outcome": "won",
+   "when": "fight.merciful >= 1 and lean >= 1 and brutality <= 4",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "A boy crawls out from beneath a market stall. You see a woman carrying a notebook emerge from the alley where the caster disappeared."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I remember you from training. Did you mean to let it escape? I'm curious."
+    },
+    {
+     "speaker": "pim",
+     "text": "My name's Pim. Why did you let it go? Won't it come back?"
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Perhaps it won't. I'd like to check whether we see it again."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I meant to. Pim, come with me.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      },
+      {
+       "op": "set",
+       "var": "pim",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I meant to. Pim, go with the convoy.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "It got away from me. Pim, stay close.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "set",
+       "var": "pim",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "text": "It got away from me. Pim, go with the convoy.",
+     "when": "evacuees >= 1",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena5.won.tamsin",
+   "mission": "arena5",
+   "outcome": "won",
+   "when": "lean >= 1 and brutality <= 4",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "A boy crawls out from beneath a market stall. You see a woman carrying a notebook emerge from the alley where the caster disappeared."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I remember you from training. Shame it ran off so soon. I'd have liked to watch that one a little longer."
+    },
+    {
+     "speaker": "pim",
+     "text": "My name's Pim. How did you move that fast? Can you teach me?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Come with me, Pim. Watch how I move.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "set",
+       "var": "pim",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Go with the convoy, Pim.",
+     "when": "evacuees >= 1",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "Stick with me, Pim. Let's follow Tamsin.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "set",
+       "var": "pim",
+       "n": 1
+      },
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena5.lost.tamsin",
+   "mission": "arena5",
+   "outcome": "lost",
+   "when": "lean >= 1 and brutality <= 4",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The pups slip past you. By the time you turn around, the caster is gone."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Sit for a moment. Remember what I taught you in training? Check yourself for bites first."
+    },
+    {
+     "speaker": "pim",
+     "text": "My name's Pim. I saw you fall. How did you get back up?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Come on, Pim. You're coming with me.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "set",
+       "var": "pim",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Go with the convoy, Pim.",
+     "when": "evacuees >= 2",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "Come with me, Pim. We'll stay with Tamsin.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "set",
+       "var": "pim",
+       "n": 1
+      },
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena6.won.pim",
+   "mission": "arena6",
+   "outcome": "won",
+   "when": "lean >= 1 and lean <= 3 and evacuees >= 1 and pim == 1 and brutality <= 4",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "halvard",
+     "text": "Take the main road. We have a line there. Finish anything that kneels."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I'd take the shore road. The fauna have been keeping away from it, though I couldn't tell you why."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Which road is shorter? The children can barely walk! Somebody choose!"
+    },
+    {
+     "speaker": "pim",
+     "text": "Which road are you taking? Can I go that way too?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Follow Halvard along the main road.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Follow Tamsin along the shore road.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Ask the group to decide by a vote.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena6.won.route",
+   "mission": "arena6",
+   "outcome": "won",
+   "when": "lean >= 1 and lean <= 3 and evacuees >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "halvard",
+     "text": "Take the main road. We have a line there. Finish anything that kneels."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I'd take the shore road. The fauna have been keeping away from it, though I couldn't tell you why."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Which road is shorter? The children can barely walk! Somebody choose!"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Follow Halvard along the main road.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Follow Tamsin along the shore road.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Ask the group to decide by a vote.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena6.won.alone",
+   "mission": "arena6",
+   "outcome": "won",
+   "when": "lean >= 1 and lean <= 3",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "With the convoy gone, you hear a fresh argument about which road to take."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Back up the main road. We hold it. Finish anything that kneels."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "We could follow the shore. I'd like to see which parts of it the fauna avoid."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Take the main road with Halvard.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Head along the shore with Tamsin.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Keep walking without choosing a side yet.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena6.lost.route",
+   "mission": "arena6",
+   "outcome": "lost",
+   "when": "lean >= 1 and lean <= 3 and evacuees >= 1",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "While the argument carries on, the large dogs break through your line."
+    },
+    {
+     "speaker": "halvard",
+     "text": "We gave them too much time."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "We need to choose a route we can defend. Then we can get moving."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Follow Halvard along the main road.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Follow Tamsin along the shore road.",
+     "when": "true",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Get everyone walking before we argue further.",
+     "when": "true",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena6.fallback",
+   "mission": "arena6",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Ahead of you the road forks, with one branch leading to the inner wall and the other down to the shore."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena7.won.pim_finished",
+   "mission": "arena7",
+   "outcome": "won",
+   "when": "pim == 1 and brutality <= 4 and fight.brutal >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Pim picks up a stone and strikes the dead brute's head, copying the way you swung your tool."
+    },
+    {
+     "speaker": "pim",
+     "text": "You hit it when it was kneeling. Is that when you're supposed to kill it?"
+    },
+    {
+     "speaker": "pim",
+     "text": "Can I do it next time?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Put the stone down, Pim. This is serious.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Yes. You finish them when they kneel.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena7.won.pim_spared",
+   "mission": "arena7",
+   "outcome": "won",
+   "when": "pim == 1 and brutality <= 4 and fight.merciful >= 1 and fight.brutal == 0",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You watch Pim follow the brute with his eyes as it limps over the quarry rim."
+    },
+    {
+     "speaker": "pim",
+     "text": "You let it go when it knelt. Are we supposed to do that every time?"
+    },
+    {
+     "speaker": "pim",
+     "text": "Even if it comes back and tries to bite us again?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Yes. Let them go once they kneel.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Only the first time they kneel.",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "We'll talk about it when we're safe.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena7.won.dell",
+   "mission": "arena7",
+   "outcome": "won",
+   "when": "evacuees >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You see the convoy emerge from behind the stone blocks at the foot of the quarry wall."
+    },
+    {
+     "speaker": "dell",
+     "text": "Let's hear everybody count off. Good. Nobody went over the edge."
+    },
+    {
+     "speaker": "dell",
+     "text": "Ten minutes to catch our breath. Anyone with a spare bottle, pass it around. We're out of stock till the shore."
+    },
+    {
+     "speaker": "convoy",
+     "text": "They could come over that rim again! The kids need to sit down! Fine, just keep watch!"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Help build a stone barrier along the rim.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": 1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Keep watch over the rim by yourself.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena7.lost.dell",
+   "mission": "arena7",
+   "outcome": "lost",
+   "when": "evacuees >= 2",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "A brute gets past you into the quarry. By the time it climbs out, several people are injured."
+    },
+    {
+     "speaker": "dell",
+     "text": "Count off, please. All right, that's everyone who's still with us. Help each other up."
+    },
+    {
+     "speaker": "convoy",
+     "text": "We can't stay in this hole! Where are we supposed to go? Anywhere but here!"
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena7.fallback",
+   "mission": "arena7",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You stand on the quarry floor as the dust settles. Grass along the rim bends in the wind."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena8.won.stragglers",
+   "mission": "arena8",
+   "outcome": "won",
+   "when": "lean >= 1 and evacuees >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The stalkers are gone, but you can still see people struggling to cross the quarry floor."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Did you see them pick out the people who couldn't keep up? We should keep the slower walkers in the middle."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I could be wrong about why they choose them. Still, it's worth trying."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Four people are still down there! We'll all be caught if we wait! They're our neighbours!"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Head back into the quarry for them.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": 1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Leave them and move the others out.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": -1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Try Tamsin's idea. Put the slower walkers in the middle.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena8.won.convoy",
+   "mission": "arena8",
+   "outcome": "won",
+   "when": "evacuees >= 1",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The stalkers are gone, but you can still see people struggling to cross the quarry floor."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Four people are still down there! We'll all be caught if we wait! They're our neighbours!"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Head back into the quarry for them.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": 1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Leave them and move the others out.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": -1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena8.lost.stragglers",
+   "mission": "arena8",
+   "outcome": "lost",
+   "when": "lean >= 1 and evacuees >= 2",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The brute keeps you pinned at the quarry wall while the stalkers pick off the people falling behind."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "They went for the slowest people. We should have put them in the middle. I'm sorry."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Some of them are still down there! We can't go back in! Then somebody help them!"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Return for the people still in the quarry.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Leave them and get the others to safety.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": -1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Follow Tamsin's advice. Put the slower walkers in the middle.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena8.fallback",
+   "mission": "arena8",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You hear little from the quarry now. Whatever hunted there has vanished among the rocks."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena9.won.halvard",
+   "mission": "arena9",
+   "outcome": "won",
+   "when": "lean <= 3 and remnant >= 1 and evacuees >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "From the beach path you can see the grey water, the docks and the beacon shining farther down the shore."
+    },
+    {
+     "speaker": "halvard",
+     "text": "See your people to the shore. After that, I want you with us. The Holdouts are going back in."
+    },
+    {
+     "speaker": "halvard",
+     "text": "We're taking the streets back one at a time. We need people who can fight."
+    },
+    {
+     "speaker": "remnant",
+     "text": "We've got people pinned farther up the road. They need help now, while we've still got them."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Go back up the road to help the Holdouts.",
+     "when": "remnant >= 1 and remnant <= 2 and evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "remnant",
+       "n": 1,
+       "when": "remnant >= 1 and remnant <= 2"
+      },
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": -1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'm considering it. Ask me again at the shore.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Let's get the convoy there first. Then we'll talk.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena9.lost.halvard",
+   "mission": "arena9",
+   "outcome": "lost",
+   "when": "lean <= 3 and remnant >= 1 and evacuees >= 2",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The scouts circle you on the sand and reach the people behind you. The caster is nowhere in sight."
+    },
+    {
+     "speaker": "halvard",
+     "text": "One person can't defend that many people. You need a line."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Once you reach the shore, come back with the Holdouts. We cover each other."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Maybe I should. Let's talk when we reach the shore.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'm staying with these people. They need me.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena9.fallback",
+   "mission": "arena9",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The path slopes down to the water. You can see the beacon shining farther along the shore."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena10.won.dell",
+   "mission": "arena10",
+   "outcome": "won",
+   "when": "evacuees >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The heavy brute lies across the shore road. You can smell the water from where you stand."
+    },
+    {
+     "speaker": "dell",
+     "text": "I keep thinking about the shop. There's a whole delivery of tins I never got onto the shelves."
+    },
+    {
+     "speaker": "dell",
+     "text": "I know we've got to leave. I wish I'd had time to put a sign on the shop door."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "The shop can wait for you.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "You've got people to look after now.",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "Spend some time walking with the stragglers.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "evacuees",
+       "n": 1,
+       "when": "evacuees >= 1"
+      }
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena10.lost.dell",
+   "mission": "arena10",
+   "outcome": "lost",
+   "when": "evacuees >= 2",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The heavy brute breaks through your line and heads back up the road. People lie injured in the gutter."
+    },
+    {
+     "speaker": "dell",
+     "text": "Let's count again. Everyone who can hear me, count off. We'll get the rest on their feet."
+    },
+    {
+     "speaker": "dell",
+     "text": "Look, there's the water. We're nearly there. Keep going a little longer."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena10.fallback",
+   "mission": "arena10",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You follow the shore road between empty houses, with the water now in view."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena11.won.both",
+   "mission": "arena11",
+   "outcome": "won",
+   "when": "lean >= 1 and lean <= 3",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The caster limps away up the shore road. The place where you struck it still glows."
+    },
+    {
+     "speaker": "halvard",
+     "text": "It'll bring more down on us. Next time, go after it."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Perhaps it'll stay away because we let it go. I haven't seen the ones from the market again."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Give them time."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Halvard's right. We should hunt them down.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Tamsin's right. Let them retreat.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "I'll decide if we see one again.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena11.lost.both",
+   "mission": "arena11",
+   "outcome": "lost",
+   "when": "lean >= 1 and lean <= 3",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The heavy brute keeps you pinned as the caster escapes up the shore road."
+    },
+    {
+     "speaker": "halvard",
+     "text": "You let the caster get away and the brute nearly had you. Pick a target and stay on it."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "The caster's injured and it's leaving. I hope it'll give us one less to fight next time."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'm with Halvard. We should hunt them down.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'm with Tamsin. Let them retreat.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "I'll decide if we see one again.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena11.halvard",
+   "mission": "arena11",
+   "outcome": "any",
+   "when": "lean == 0",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You lose sight of the caster up the shore road."
+    },
+    {
+     "speaker": "halvard",
+     "text": "A caster gets away and comes back with a pack. I've seen it too many times."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Run the next one down. You have your orders."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll make sure the next one stays down.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "I'll follow your orders.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena11.tamsin",
+   "mission": "arena11",
+   "outcome": "any",
+   "when": "lean == 4",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You lose sight of the caster up the shore road."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Did you see the way it limped? It reminded me of the one at the market. Could be the same one."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I'd like to know whether we see it again. I'll keep a record."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Make a note of this one.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "What if we see it again?",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "evacuees",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena12.convoy_pim",
+   "mission": "arena12",
+   "outcome": "any",
+   "when": "evacuees >= 1 and pim == 1 and brutality <= 4",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The warden is out of sight at the shore point. You can see the road that leads to the docks."
+    },
+    {
+     "speaker": "dell",
+     "text": "I've counted everyone. We can manage the rest of the way to the docks, if you've got to go."
+    },
+    {
+     "speaker": "dell",
+     "text": "If you're going back, go on. I'll still count you as one of ours."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Come to the docks with us! Somebody has to help back there! We're leaving now!"
+    },
+    {
+     "speaker": "pim",
+     "text": "Can I come wherever you're going? I'll go with them if you want me to."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll go to the docks with you.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "set",
+       "var": "went",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Keep going without me. I'm heading back into the city.",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "Stay with Dell, Pim. I'm going back into the city.",
+     "when": "pim == 1 and evacuees >= 1",
+     "effects": [
+      {
+       "op": "set",
+       "var": "pim",
+       "n": 0
+      }
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena12.convoy",
+   "mission": "arena12",
+   "outcome": "any",
+   "when": "evacuees >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The warden is out of sight at the shore point. You can see the road that leads to the docks."
+    },
+    {
+     "speaker": "dell",
+     "text": "I've counted everyone. We can manage the rest of the way to the docks, if you've got to go."
+    },
+    {
+     "speaker": "dell",
+     "text": "If you're going back, go on. I'll still count you as one of ours."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Come to the docks with us! Somebody has to help back there! We're leaving now!"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll go to the docks with you.",
+     "when": "evacuees >= 1",
+     "effects": [
+      {
+       "op": "set",
+       "var": "went",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Keep going without me. I'm heading back into the city.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena12.alone_halvard",
+   "mission": "arena12",
+   "outcome": "any",
+   "when": "evacuees == 0 and lean <= 3 and remnant >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You reach the road to the docks. There is no convoy waiting at the shore point."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Come back into the city with us. The Holdouts have a place for you."
+    },
+    {
+     "speaker": "remnant",
+     "text": "We've got food for the people who fought. That includes you."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Tell me where you need me.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Let me stay by the water a little longer.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena12.alone",
+   "mission": "arena12",
+   "outcome": "any",
+   "when": "evacuees == 0",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You reach the road to the docks. There is no convoy waiting at the shore point."
+    },
+    {
+     "speaker": "narration",
+     "text": "The city burns behind you. Farther along the shore, the beacon shines through the smoke."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Head back into the city.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Stay a little longer by the water.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena13.won.halvard_close",
+   "mission": "arena13",
+   "outcome": "won",
+   "when": "lean <= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "With the beast down in the pit, you see someone on the docks making room for you on the line."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Good. I've been keeping a place for you."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Take the left side of the crane. We'll eat together when it's quiet."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Take me to my position.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'll defend the docks. I won't join your line.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena13.won.halvard_wary",
+   "mission": "arena13",
+   "outcome": "won",
+   "when": "lean >= 2 and lean <= 3",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The beast lies still at the bottom of the pit as you climb back onto the docks."
+    },
+    {
+     "speaker": "halvard",
+     "text": "So Tamsin taught you to fight. You handled yourself well down there. There's a place for you on the line."
+    },
+    {
+     "speaker": "halvard",
+     "text": "We'll see about food later. For now, take the position I give you."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "All right. Give me a position.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'll go wherever the fighting is.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena13.lost.halvard",
+   "mission": "arena13",
+   "outcome": "lost",
+   "when": "lean <= 3 and remnant >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The beast gets out of the pit and breaks the line before it goes down. You see two Holdouts carried from the docks."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Get our wounded clear. Then close the gap."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Keep the next one in the pit. Can you do that?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll keep it down there next time.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I did everything I could.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena13.fallback",
+   "mission": "arena13",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You hear the water against the dock pilings. The pit below you lies still."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena14.won.pim",
+   "mission": "arena14",
+   "outcome": "won",
+   "when": "pim == 1 and brutality <= 4",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Pim holds his tool up throughout the fight. You see him swing at a pup as it darts in, and the pup runs away."
+    },
+    {
+     "speaker": "pim",
+     "text": "I went round it like you do. Did I do it right? Did you see me?"
+    },
+    {
+     "speaker": "pim",
+     "text": "Look at my hands. They won't stop. Does that happen to you too?"
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I saw you. You handled it well.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "That's normal. Give it a little time.",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "Stay behind me during the next fight.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena14.lost.pim",
+   "mission": "arena14",
+   "outcome": "lost",
+   "when": "pim == 1 and brutality <= 4",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The alpha knocks Pim off his feet. You pull him out of its path as the pack rushes along the docks."
+    },
+    {
+     "speaker": "pim",
+     "text": "I couldn't remember any of it. I couldn't even remember how to hold my tool."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "You managed to get back up. Remember that.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Next time, keep me between you and them.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena14.fallback",
+   "mission": "arena14",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The docks are quiet now. Beneath the boards, you hear water slap against the pilings."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena15.won.tamsin_spared",
+   "mission": "arena15",
+   "outcome": "won",
+   "when": "lean >= 1 and fight.merciful >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You watch a whelp limp away along the waterline while Tamsin makes a note."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "See the tear in its ear? We'll be able to recognise it if we meet it again."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Even if we never see it again, we've only watched one whelp. Remind me of that."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll help you keep an eye out for it.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "What if it comes back with the caster?",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "You can keep watching. I'll keep my tool ready.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 0,
+     "when": "fight.won == 0 and lean <= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena15.lost.tamsin_lost",
+   "mission": "arena15",
+   "outcome": "lost",
+   "when": "lean == 1",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The caster's storm sweeps across the docks and you can barely see the boards beneath your feet."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Get clear! I'll lead it away along the water!"
+    },
+    {
+     "speaker": "narration",
+     "text": "When you can see again, both Tamsin and the caster are gone. Her notebook lies soaked on the boards."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Take Tamsin's notebook with you.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Return to the line.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 0,
+     "when": "fight.won == 0 and lean <= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena15.lost.tamsin",
+   "mission": "arena15",
+   "outcome": "lost",
+   "when": "lean >= 2",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The whelps slip under your guard. Before you can recover, the caster's storm hits you."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "We never got a chance to see what they'd do when beaten. Let me have a look at those bruises."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "If one kneels next time, could you give it a chance to walk away? I'd like to watch it."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll give the next one a chance.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "The next one stays down.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 0,
+     "when": "fight.won == 0 and lean <= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena15.fallback",
+   "mission": "arena15",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You feel rain coming in off the water as the caster's storm begins to clear."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 0,
+     "when": "fight.won == 0 and lean <= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena16.won.sweep",
+   "mission": "arena16",
+   "outcome": "won",
+   "when": "lean <= 3",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The iron brute is down. You see wounded stalkers crawling into the shadows behind the cranes."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Take the lead. Search between the cranes and finish every wounded one you find."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Leave one alive and it learns where our line is. Then it finds a way through."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll lead the sweep through the cranes.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'll fight any that attack us.",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "Leave the wounded creatures alone.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena16.lost.sweep",
+   "mission": "arena16",
+   "outcome": "lost",
+   "when": "lean <= 3 and remnant >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You see stalkers break through the Holdouts' line at the cranes, clearing a path for the iron brute."
+    },
+    {
+     "speaker": "halvard",
+     "text": "They found the same gap again. That's what comes of leaving them alive."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Once we've got the line back, you'll lead the sweep. Finish every wounded one."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "I'll lead the sweep through the cranes.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "I'll fight any that attack us.",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "Leave the wounded creatures alone.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena16.fallback",
+   "mission": "arena16",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Above you the cranes creak in the wind. Something limps into the space between them and disappears."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena17.won.spared",
+   "mission": "arena17",
+   "outcome": "won",
+   "when": "lean >= 1 and lean <= 3 and fight.merciful >= 1 and fight.brutal == 0",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You step back as the elder beast kneels. It gets up, gathers its two pups and leads them away from the docks."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Did you see how long it waited before the fight? And how it went back for the pups? That's new to me."
+    },
+    {
+     "speaker": "halvard",
+     "text": "It took its time watching you. Now it knows you'll spare it."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Halvard's right. I should have finished it.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Tamsin's right. It may have understood why I stopped.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "We'll find out if we meet it again.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena17.won.finished",
+   "mission": "arena17",
+   "outcome": "won",
+   "when": "lean >= 1 and lean <= 3 and fight.brutal >= 1 and fight.merciful == 0",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You finish the elder beast after it kneels. Every creature that kneels in this fight stays down."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Good. An elder like that could have taught the rest what it saw here."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "It stood there for a while before it charged. I wonder what it was considering. We could have learned something."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Halvard's right. It could have taught the others.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Tamsin's right. I should have given it time.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "It's over. Let's move on.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena17.both",
+   "mission": "arena17",
+   "outcome": "any",
+   "when": "lean >= 1 and lean <= 3",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You can still picture the elder beast standing at the end of the dock, waiting before it charged."
+    },
+    {
+     "speaker": "halvard",
+     "text": "It was sizing us up. Next time, don't give it that chance."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Or it was deciding whether to attack at all. Neither of us knows what it was doing."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Next time I'll strike before it can study us.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Next time I'll wait and see what it does.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "You're both guessing.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena17.fallback",
+   "mission": "arena17",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You pass deep scores in the boards where the elder beast stood. The docks lie quiet."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena18.both",
+   "mission": "arena18",
+   "outcome": "any",
+   "when": "lean >= 1 and lean <= 3",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Scouts and casters circle the base of the beacon. You catch a glimpse of something moving in the lamp room above."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I've taken to calling it the Light Keeper. Perhaps it's older than the others. It seems to be waiting for something."
+    },
+    {
+     "speaker": "halvard",
+     "text": "My guess is it taught them how to get past the wall and the docks. Kill it and the others lose their teacher."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Even if I'm wrong, we still need it dead."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Halvard's explanation makes sense to me.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": -1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Tamsin's explanation makes sense to me.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "lean",
+       "n": 1,
+       "when": "lean >= 1 and lean <= 3"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "We can argue later. Let's get up there.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena18.halvard",
+   "mission": "arena18",
+   "outcome": "any",
+   "when": "lean == 0",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Scouts and casters circle the base of the beacon. You catch a glimpse of something moving in the lamp room above."
+    },
+    {
+     "speaker": "halvard",
+     "text": "We've been calling it the Light Keeper. I reckon that's the one that showed them how to get past our wall."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Whatever its role, we're going to kill it."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Let's kill it.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "We need to secure the way in first.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena18.tamsin",
+   "mission": "arena18",
+   "outcome": "any",
+   "when": "lean == 4",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Scouts and casters circle the base of the beacon. You catch a glimpse of something moving in the lamp room above."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I've taken to calling it the Light Keeper. It seems older than the others. Perhaps it's up there waiting for something."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I might be wrong. A closer look may tell us very little."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Keep near me as we climb.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Put that theory in your notebook.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena19.won.pim",
+   "mission": "arena19",
+   "outcome": "won",
+   "when": "pim == 1 and brutality <= 4",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The heavy brute lies in the water and the whelp is gone. You still have the last dock."
+    },
+    {
+     "speaker": "pim",
+     "text": "Is this the last one? Are we going to the beacon now?"
+    },
+    {
+     "speaker": "pim",
+     "text": "Did you see me stay behind you? I only stepped out once. Maybe twice."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Yes. We're heading to the beacon.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "You did well enough, Pim.",
+     "effects": []
+    },
+    {
+     "id": "c",
+     "text": "Keep close to me on the stairs.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena19.won.dell",
+   "mission": "arena19",
+   "outcome": "won",
+   "when": "evacuees >= 1 and went == 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You see the convoy waiting on the last dock, still carrying its bags and tools."
+    },
+    {
+     "speaker": "dell",
+     "text": "Just counted everybody again. We've got the same number we had this morning. What a relief."
+    },
+    {
+     "speaker": "dell",
+     "text": "You got us all the way here. You don't have to face whatever's in that beacon for our sake."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Look after them, Dell.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "Count me as one of you.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena19.lost.holdouts",
+   "mission": "arena19",
+   "outcome": "lost",
+   "when": "remnant >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The heavy brute breaks through on the last dock. You see the Holdouts pull their wounded away from the water."
+    },
+    {
+     "speaker": "remnant",
+     "text": "There's food left. We'll divide it between those of us still standing. Get yourself a plate."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Get some rest. I'll cover the gap.",
+     "effects": []
+    },
+    {
+     "id": "b",
+     "text": "I'll take a plate, thanks.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena19.fallback",
+   "mission": "arena19",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The last dock creaks beneath you as the tide shifts. The beacon stands farther along the shore."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena20.halvard_falls_alone",
+   "mission": "arena20",
+   "outcome": "any",
+   "when": "lean <= 1 and (remnant == 0 or (fight.won == 0 and remnant == 1))",
+   "priority": 5,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The warden catches Halvard with its last swing at the foot of the beacon."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Go up. I'll stay here. Get moving."
+    },
+    {
+     "speaker": "narration",
+     "text": "Halvard stays on the ground. You leave her at the foot of the stairs and start climbing."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena20.halvard_falls_tamsin",
+   "mission": "arena20",
+   "outcome": "any",
+   "when": "lean >= 2 and lean <= 3 and (remnant == 0 or (fight.won == 0 and remnant == 1))",
+   "priority": 5,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The warden catches Halvard with its last swing at the foot of the beacon."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Both of you, up the stairs. Leave me here."
+    },
+    {
+     "speaker": "narration",
+     "text": "Halvard stays on the ground. You start up the stairs with Tamsin beside you."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "She wanted us to get up there. Come on."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena20.halvard_walks",
+   "mission": "arena20",
+   "outcome": "any",
+   "when": "lean <= 1 and remnant >= 1",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You find the beacon door hanging open, with a dark stairway beyond it."
+    },
+    {
+     "speaker": "halvard",
+     "text": "You're coming up with me. Everyone else, hold this door."
+    },
+    {
+     "speaker": "remnant",
+     "text": "We've got the door. Go on, we'll keep the stairs clear."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena20.both_walk",
+   "mission": "arena20",
+   "outcome": "any",
+   "when": "lean == 2",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You find the beacon door hanging open, with a dark stairway beyond it."
+    },
+    {
+     "speaker": "halvard",
+     "text": "I'll lead. Stay behind me on the stairs."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I'll go last. Give me a chance to see what it does before we attack."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Take your look. After that, we finish it."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena20.tamsin_walks",
+   "mission": "arena20",
+   "outcome": "any",
+   "when": "lean >= 3",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You find the beacon door hanging open, with a dark stairway beyond it."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I'll come with you. I'd like to see what's up there for myself."
+    },
+    {
+     "speaker": "narration",
+     "text": "You start up the unlit stairway with Tamsin beside you."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "remnant",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena21.won.pim",
+   "mission": "arena21",
+   "outcome": "won",
+   "when": "pim == 1 and brutality <= 4",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You watch the Light Keeper sink to its knees in front of the lamp."
+    },
+    {
+     "speaker": "narration",
+     "text": "You bring the utility tool down to finish it. The Light Keeper falls and does not rise."
+    },
+    {
+     "speaker": "pim",
+     "text": "It was on its knees. You killed it."
+    }
+   ],
+   "answers": [],
+   "effects": []
+  },
+  {
+   "id": "arena21.won.halvard",
+   "mission": "arena21",
+   "outcome": "won",
+   "when": "lean <= 1 and remnant >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You watch the Light Keeper sink to its knees in front of the lamp."
+    },
+    {
+     "speaker": "narration",
+     "text": "You bring the utility tool down to finish it. The Light Keeper falls and does not rise."
+    },
+    {
+     "speaker": "halvard",
+     "text": "It's over."
+    }
+   ],
+   "answers": [],
+   "effects": []
+  },
+  {
+   "id": "arena21.fallback",
+   "mission": "arena21",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The light fills the lamp room as you face the Light Keeper."
+    },
+    {
+     "speaker": "narration",
+     "text": "You grip your utility tool. In the lamp room, you can hear your own breathing."
+    }
+   ],
+   "answers": [],
+   "effects": []
+  },
+  {
+   "id": "arena22.route1",
+   "mission": "arena22",
+   "outcome": "any",
+   "when": "route == 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The dogs move past the wall road toward the gatehouse. They are still heading away from the beacon."
+    },
+    {
+     "speaker": "narration",
+     "text": "The ground shakes again. Dust falls from the top of the wall."
+    },
+    {
+     "speaker": "narration",
+     "text": "The gatehouse stands between you and the streets where the dogs are gathering."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "See where the dogs are headed.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Light a signal fire for survivors.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Follow the road toward the centre.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena22.route2",
+   "mission": "arena22",
+   "outcome": "any",
+   "when": "route == 2 and lean <= 3 and remnant >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The road from the hive brought you back to the outer wall. Fauna are moving along it toward the centre."
+    },
+    {
+     "speaker": "narration",
+     "text": "The ground shudders. Loose stone falls into the road."
+    },
+    {
+     "speaker": "halvard",
+     "text": "We burned the hive. Something underneath survived."
+    },
+    {
+     "speaker": "remnant",
+     "text": "We'll keep the road open. Tell us where you need us."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Call the Holdouts to your side.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Ask Halvard what might be beneath the hive.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Leave the Holdouts here and go ahead.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena22.route3",
+   "mission": "arena22",
+   "outcome": "any",
+   "when": "route == 3 and lean <= 3 and remnant >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You can see the lamps of the inner wall from the road. The fighting there has stopped."
+    },
+    {
+     "speaker": "narration",
+     "text": "The fauna turn toward the centre as the ground shakes."
+    },
+    {
+     "speaker": "halvard",
+     "text": "There it is. Whatever we've been fighting toward is coming up."
+    },
+    {
+     "speaker": "remnant",
+     "text": "We've fought our way this far. Let's go the rest of the way."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Lead the Holdouts toward the gatehouse.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Study the fauna before setting out.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Leave them at the wall and go ahead.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena22.route4_pim",
+   "mission": "arena22",
+   "outcome": "any",
+   "when": "route == 4 and evacuees >= 1 and went == 1 and lean >= 1 and pim == 1 and brutality <= 4",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The dogs on the wall road are following the same direction as the creatures that turned back from the ferry."
+    },
+    {
+     "speaker": "narration",
+     "text": "You remember the tremor at the far shore and the beacon flickering across the water."
+    },
+    {
+     "speaker": "narration",
+     "text": "Pim had asked to come back with you when you left the landing."
+    },
+    {
+     "speaker": "narration",
+     "text": "Dell had wanted him to stay with the others."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "They're still going toward the centre. I'd like to see where they stop."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Send word to Dell for volunteers.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Study the creatures with Tamsin.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Follow the wall road with Tamsin.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena22.route4",
+   "mission": "arena22",
+   "outcome": "any",
+   "when": "route == 4 and evacuees >= 1 and went == 1 and lean >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The dogs on the wall road are following the same direction as the creatures that turned back from the ferry."
+    },
+    {
+     "speaker": "narration",
+     "text": "You remember the beacon flickering across the water when the tremor reached the far shore."
+    },
+    {
+     "speaker": "narration",
+     "text": "Before you left the landing, Dell had counted everyone and asked you to leave the children with him."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "They're still going toward the centre. I'd like to see where they stop."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Send word to Dell for volunteers.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Study the creatures with Tamsin.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Follow the wall road with Tamsin.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena22.route5",
+   "mission": "arena22",
+   "outcome": "any",
+   "when": "route == 5 and lean >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The creatures you followed from the shore are moving through the wall road."
+    },
+    {
+     "speaker": "narration",
+     "text": "The ground trembles again. The dogs keep heading toward the centre."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Have you ever seen them move together like that? I'd like to see where they go."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Track the fauna with Tamsin.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Send word to the shore camp for volunteers.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Head straight toward the gatehouse.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena22.route6",
+   "mission": "arena22",
+   "outcome": "any",
+   "when": "route == 6",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The creatures you followed from the ridge are moving along the wall."
+    },
+    {
+     "speaker": "narration",
+     "text": "You feel another tremor through your boots."
+    },
+    {
+     "speaker": "narration",
+     "text": "Every creature in sight is heading toward the city centre."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Trail the fauna toward the gatehouse.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for anyone still in the city.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Head toward the gatehouse without investigating.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena23.won.tamsin",
+   "mission": "arena23",
+   "outcome": "won",
+   "when": "(route == 4 or route == 5) and lean >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "A blow in the air brings a drifter to the ground. Once it falls, it struggles to fight back."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Drifters. See how they fly ahead and circle back? They could be guiding the others."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Ask what the drifters might be leading them toward.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for fighters to join you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Continue along the road.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena23.won.halvard",
+   "mission": "arena23",
+   "outcome": "won",
+   "when": "(route == 2 or route == 3) and lean <= 3 and remnant >= 1 and allies >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You knock the drifters out of the air. Others circle above the outer road."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Catch them while they're flying. One hit brings them down."
+    },
+    {
+     "speaker": "remnant",
+     "text": "Never fought anything like those before. Best get used to it."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Ask Halvard to send runners for reinforcements.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Study the drifters' flight path.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Press on along the road.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena23.lost.allies",
+   "mission": "arena23",
+   "outcome": "lost",
+   "when": "allies >= 1",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The drifters swoop over the outer road together. One of the people who answered your call suffers a deep bite."
+    },
+    {
+     "speaker": "narration",
+     "text": "Your injured companion turns back. You continue along the road with fewer people beside you."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Track the drifters as they fly off.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call out for help from anyone within earshot.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Continue toward the wall.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena23.fallback",
+   "mission": "arena23",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Drifters circle above the outer road on their way to the centre. A hit in the air brings one down."
+    },
+    {
+     "speaker": "narration",
+     "text": "The outer wall stands ahead of you, unlit. Its gate is open."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Observe the direction of their flight.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call out for anyone within earshot.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Head toward the gate.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena24.won.call",
+   "mission": "arena24",
+   "outcome": "won",
+   "when": "remnant >= 1 or (evacuees >= 1 and went == 1) or (lean >= 1 and route != 4 and route != 5)",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The lamp warden drops to its knees in the outer gate."
+    },
+    {
+     "speaker": "narration",
+     "text": "Beyond the gate, the streets lead toward the centre. You have a moment to call for help."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Call the Holdouts to the gate.",
+     "when": "remnant >= 1 and route != 2 and route != 3",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for Dell and anyone able to fight.",
+     "when": "evacuees >= 1 and went == 1",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Get a message to Tamsin.",
+     "when": "lean >= 1 and route != 4 and route != 5",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "text": "Send runners to call for volunteers.",
+     "when": "route == 2 or route == 3",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "text": "Enter the city without waiting for help.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena24.lost.allies",
+   "mission": "arena24",
+   "outcome": "lost",
+   "when": "allies >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The lamp warden blocks the gate. Its final swing strikes one of the people who answered your call."
+    },
+    {
+     "speaker": "narration",
+     "text": "Your injured companion is carried back along the road. You make it through the gate at a slower pace."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Light a signal fire on the wall.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Continue into the city.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena24.fallback",
+   "mission": "arena24",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You reach the outer gate bruised and short of breath from the fight."
+    },
+    {
+     "speaker": "narration",
+     "text": "From here, you can follow the streets toward the centre."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Light a signal fire at the gate.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Pass through the gate.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena25.tamsin",
+   "mission": "arena25",
+   "outcome": "any",
+   "when": "(route == 4 or route == 5) and lean >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Beyond the inner wall, a creature flees when approached. It never attacks. Dogs fight steadily beside it, and your fastest swings slow."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I'd call that one a hush. See how steady the dogs are near it? Give me time to watch the next one."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Observe the next hush with her.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Send word that you need more fighters.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Drive off any others you encounter.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena25.halvard",
+   "mission": "arena25",
+   "outcome": "any",
+   "when": "(route == 2 or route == 3) and lean <= 3 and remnant >= 1 and allies >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Beyond the inner wall, a creature flees when approached. It never attacks. Dogs fight steadily beside it, and your fastest swings slow."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Kill that one first. It keeps the others fighting."
+    },
+    {
+     "speaker": "remnant",
+     "text": "Look at it run. Guess that's what these things do."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Trail the creature that fled.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Ask Halvard to call in the remaining fighters.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Make the next hush your first target.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena25.lost.allies",
+   "mission": "arena25",
+   "outcome": "lost",
+   "when": "allies >= 1",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The dogs near the hush keep up their attack. One of the people who joined you falls beneath them and is carried back."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Trail the fleeing hush.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Continue through the streets.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena25.fallback",
+   "mission": "arena25",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Beyond the inner wall, a creature flees when approached. It never attacks. Dogs fight steadily beside it, and your fastest swings slow."
+    },
+    {
+     "speaker": "narration",
+     "text": "You watch it retreat through the old streets toward the centre."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Trail the fleeing creature.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for anyone willing to join you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Leave it to run.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena26.spared",
+   "mission": "arena26",
+   "outcome": "won",
+   "when": "fight.merciful >= 2",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You leave the kneeling stalkers alive. They retreat along the old streets toward the centre."
+    },
+    {
+     "speaker": "narration",
+     "text": "Every creature you spare tonight heads in the same direction."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Track the stalkers you left alive.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for more people to help.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Continue through the old streets.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena26.finished",
+   "mission": "arena26",
+   "outcome": "won",
+   "when": "fight.brutal >= 2",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You finish the stalkers as they kneel. A hush watches from the end of the street before running away."
+    },
+    {
+     "speaker": "narration",
+     "text": "The old streets fall quiet behind you. You hear nothing following."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Trail the fleeing hush.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Send word to anyone willing to help.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Continue through the old streets.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena26.lost.allies",
+   "mission": "arena26",
+   "outcome": "lost",
+   "when": "allies >= 1",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "A stalker lunges from a doorway behind you. One of the people who answered your call steps in and takes the bite."
+    },
+    {
+     "speaker": "narration",
+     "text": "Your injured companion limps toward the inner wall. You carry on without them."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Listen for the retreating stalkers.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Continue toward the centre.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena26.fallback",
+   "mission": "arena26",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Stalkers wait in the doorways along the narrow streets. In the dark, a hush stays just beyond your reach."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Track the hush through the streets.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for reinforcements.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Continue toward the centre.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena27.hint",
+   "mission": "arena27",
+   "outcome": "won",
+   "when": "truth >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The water in the flooded underpass hums. You recognise the sound from your fight with the Light Keeper in the lamp room."
+    },
+    {
+     "speaker": "narration",
+     "text": "The Keeper and its light must have had something to do with whatever lies beneath the centre."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Press a hand against the wall and listen.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for anyone willing to join you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Continue past the underpass.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena27.lost.allies",
+   "mission": "arena27",
+   "outcome": "lost",
+   "when": "allies >= 1",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Burrowers break through the ground near the underpass. One of the people who joined you falls into the water and is pulled out injured."
+    },
+    {
+     "speaker": "narration",
+     "text": "Your injured companion turns back. Another tremor runs through the ground near the centre."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Listen for the tremor beneath you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Continue past the underpass.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena27.fallback",
+   "mission": "arena27",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Burrowers break through the soft ground near the centre. Mudfish move through the flooded underpass."
+    },
+    {
+     "speaker": "narration",
+     "text": "You feel another tremor beneath your feet, closer than before."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Listen for the tremor beneath you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for anyone willing to join you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Continue past the underpass.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena28.allies3",
+   "mission": "arena28",
+   "outcome": "won",
+   "when": "allies >= 3",
+   "priority": 5,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "By the fourth wave, the people who answered your call have taken positions at both ends of the street."
+    },
+    {
+     "speaker": "narration",
+     "text": "Some are wounded. They stay with you."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Peer into the opening at the centre.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Advance toward the centre.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena28.holdouts",
+   "mission": "arena28",
+   "outcome": "won",
+   "when": "(route == 2 or route == 3) and allies >= 1 and remnant >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Halfway through the fight, the Holdouts arrive behind you and block the street with their tools drawn."
+    },
+    {
+     "speaker": "remnant",
+     "text": "We got the message. You've earned your share of supper tonight."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Peer into the opening.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for anyone else who can reach you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Advance toward the centre.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena28.convoy",
+   "mission": "arena28",
+   "outcome": "won",
+   "when": "allies >= 1 and evacuees >= 1 and went == 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "During the third wave, the people who answered your call rush in behind you. They look frightened as they raise their tools."
+    },
+    {
+     "speaker": "narration",
+     "text": "When the fighting stops, you count the people around you. Everyone who came is still on their feet."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Peer into the opening.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call for anyone else who can reach you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Advance toward the centre.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena28.lost.allies",
+   "mission": "arena28",
+   "outcome": "lost",
+   "when": "allies >= 1",
+   "priority": 6,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The fourth wave breaks your line. One of the people who answered your call is carried away up the street."
+    },
+    {
+     "speaker": "narration",
+     "text": "You are barely holding the corner. From here, you can hear something in the opening at the centre."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Listen to the sound rising from the opening.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Advance toward the centre.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena28.fallback",
+   "mission": "arena28",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You face four waves of fauna near the centre. Beyond them, the road drops away into a hole."
+    },
+    {
+     "speaker": "narration",
+     "text": "A breath of warm air rises from somewhere below the street."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Peer into the opening.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Call out for help behind you.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "text": "Advance toward the centre.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena29.truth",
+   "mission": "arena29",
+   "outcome": "won",
+   "when": "truth >= 2",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The elder beast kneels at the edge of the hole. The road shifts as something enormous moves below it."
+    },
+    {
+     "speaker": "narration",
+     "text": "You understand the lamp now. The Light Keeper was one of the fauna, an old one. Its field spread across the city through the beacon's light."
+    },
+    {
+     "speaker": "narration",
+     "text": "That field kept the swarm's mother asleep beneath the city. Your fight in the lamp room broke its hold. She is waking."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Call for help from farther up the street.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "allies",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Descend into the hole.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena29.tamsin",
+   "mission": "arena29",
+   "outcome": "won",
+   "when": "(route == 4 or route == 5) and lean >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The elder beast kneels at the edge of the hole. The road shifts as something enormous moves below it."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "Could this be where they came from? Maybe they're returning to whatever's down there. I wish I knew."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Peer into the opening with her.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Descend into the hole.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena29.halvard",
+   "mission": "arena29",
+   "outcome": "won",
+   "when": "(route == 2 or route == 3) and lean <= 3 and remnant >= 1 and allies >= 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The elder beast kneels at the edge of the hole. The road shifts as something enormous moves below it."
+    },
+    {
+     "speaker": "halvard",
+     "text": "My guess is that the creature in the lamp room was guarding whatever's down there."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Examine the opening before descending.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Descend into the hole.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena29.lost.allies",
+   "mission": "arena29",
+   "outcome": "lost",
+   "when": "allies >= 1",
+   "priority": 5,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The brood mother and lamp warden guard the edge of the hole. One of the people who joined you is injured and sent back."
+    },
+    {
+     "speaker": "narration",
+     "text": "You continue toward the opening and descend."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Pause at the edge and listen.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Descend into the hole.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena29.fallback",
+   "mission": "arena29",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "An elder beast, a lamp warden and a brood mother stand between you and the opening at the centre."
+    },
+    {
+     "speaker": "narration",
+     "text": "Something enormous moves in the dark beneath them. The road trembles."
+    }
+   ],
+   "answers": [
+    {
+     "id": "a",
+     "text": "Peer into the darkness below.",
+     "effects": [
+      {
+       "op": "add",
+       "var": "truth",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "text": "Descend into the hole.",
+     "effects": []
+    }
+   ],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "add",
+     "var": "allies",
+     "n": -1,
+     "when": "fight.won == 0"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena30.with_people",
+   "mission": "arena30",
+   "outcome": "any",
+   "when": "allies >= 1",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The swarm's mother recedes beneath the broken street. As its field weakens, you feel the weight lift from your arms."
+    },
+    {
+     "speaker": "narration",
+     "text": "The people who answered your call climb down to you. For a moment, you all stand in silence."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  },
+  {
+   "id": "arena30.fallback",
+   "mission": "arena30",
+   "outcome": "any",
+   "when": "true",
+   "priority": 0,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The swarm's mother recedes beneath the broken street. As its field weakens, you feel the weight lift from your arms."
+    },
+    {
+     "speaker": "narration",
+     "text": "You sit at the edge of the hole as the sounds of fighting fade from the city."
+    }
+   ],
+   "answers": [],
+   "effects": [
+    {
+     "op": "add",
+     "var": "brutality",
+     "n": 1,
+     "when": "fight.brutal >= 1"
+    },
+    {
+     "op": "add",
+     "var": "mercy",
+     "n": 1,
+     "when": "fight.merciful >= 1"
+    },
+    {
+     "op": "set",
+     "var": "pim",
+     "n": 0,
+     "when": "brutality >= 4 and fight.brutal >= 1"
+    }
+   ]
+  }
+ ],
+ "interludes": [
+  {
+   "id": "alone_at_the_light",
+   "after": "arena21",
+   "when": "evacuees == 0 and remnant == 0",
+   "priority": 6,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "From the lamp room, you look down on the deserted docks and the empty streets beyond."
+    },
+    {
+     "speaker": "narration",
+     "text": "You listen for footsteps on the stairs. None come."
+    },
+    {
+     "speaker": "narration",
+     "text": "You rest your back against the glass and lay your tool across your knees."
+    },
+    {
+     "speaker": "narration",
+     "text": "You stay there and wait."
+    }
+   ],
+   "effects": [
+    {
+     "op": "set",
+     "var": "route",
+     "n": 1
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 2,
+     "when": "lean >= 1 and lean <= 3"
+    },
+    {
+     "op": "set",
+     "var": "evacuees",
+     "n": 1,
+     "when": "evacuees >= 1"
+    },
+    {
+     "op": "set",
+     "var": "remnant",
+     "n": 1,
+     "when": "remnant >= 1"
+    }
+   ]
+  },
+  {
+   "id": "hollow_city",
+   "after": "arena21",
+   "when": "brutality >= 5 and mercy <= 1 and remnant >= 1 and lean <= 3",
+   "priority": 5,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You clear the city alongside the Holdouts, street by street. Halvard says you have taken it back."
+    },
+    {
+     "speaker": "halvard",
+     "text": "This one's clear. Move to the next."
+    },
+    {
+     "speaker": "narration",
+     "text": "People emerge from the cellars. When they see you coming, they move out of your way."
+    },
+    {
+     "speaker": "remnant",
+     "text": "Give them time. Come and have something to eat with us."
+    },
+    {
+     "speaker": "narration",
+     "text": "Pim is gone. You no longer have anyone asking you to teach them how to fight."
+    }
+   ],
+   "effects": [
+    {
+     "op": "set",
+     "var": "route",
+     "n": 2
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 2,
+     "when": "lean >= 1 and lean <= 3"
+    },
+    {
+     "op": "set",
+     "var": "evacuees",
+     "n": 1,
+     "when": "evacuees >= 1"
+    },
+    {
+     "op": "set",
+     "var": "remnant",
+     "n": 1,
+     "when": "remnant >= 1"
+    }
+   ]
+  },
+  {
+   "id": "stay_and_clear",
+   "after": "arena21",
+   "when": "lean <= 1 and remnant >= 2",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You stay in the city and join the Holdouts as they fight their way back through the streets."
+    },
+    {
+     "speaker": "halvard",
+     "text": "Clear this street before dark. We'll take the next one after."
+    },
+    {
+     "speaker": "narration",
+     "text": "You watch the Holdouts lose more people over streets with little left standing. They insist the ground is worth holding."
+    },
+    {
+     "speaker": "remnant",
+     "text": "You've earned your food. Take the first helping."
+    }
+   ],
+   "effects": [
+    {
+     "op": "set",
+     "var": "route",
+     "n": 3
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 2,
+     "when": "lean >= 1 and lean <= 3"
+    },
+    {
+     "op": "set",
+     "var": "evacuees",
+     "n": 1,
+     "when": "evacuees >= 1"
+    },
+    {
+     "op": "set",
+     "var": "remnant",
+     "n": 1,
+     "when": "remnant >= 1"
+    }
+   ]
+  },
+  {
+   "id": "leave_together",
+   "after": "arena21",
+   "when": "evacuees >= 2 and lean >= 2 and ((brutality == 0 and mercy >= 0) or (brutality == 1 and mercy >= 1) or (brutality == 2 and mercy >= 2) or (brutality == 3 and mercy >= 3) or (brutality == 4 and mercy >= 4) or (brutality == 5 and mercy >= 5) or (brutality == 6 and mercy >= 6)) and went == 1",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You leave the city alongside the convoy."
+    },
+    {
+     "speaker": "dell",
+     "text": "Count off for me, one last time. That's everyone we had when we left the docks."
+    },
+    {
+     "speaker": "convoy",
+     "text": "Have we got everybody? We can't wait! Yes, everybody's here. Let's go!"
+    },
+    {
+     "speaker": "tamsin",
+     "text": "I thought leaving would be harder than this. Right now I'm glad we're getting out."
+    },
+    {
+     "speaker": "narration",
+     "text": "You watch the buildings shrink into the distance behind you."
+    }
+   ],
+   "effects": [
+    {
+     "op": "set",
+     "var": "route",
+     "n": 4
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 2,
+     "when": "lean >= 1 and lean <= 3"
+    },
+    {
+     "op": "set",
+     "var": "evacuees",
+     "n": 1,
+     "when": "evacuees >= 1"
+    },
+    {
+     "op": "set",
+     "var": "remnant",
+     "n": 1,
+     "when": "remnant >= 1"
+    }
+   ]
+  },
+  {
+   "id": "shared_shore",
+   "after": "arena21",
+   "when": "mercy >= 4 and lean >= 3 and brutality <= 2",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "Over the next few weeks, you see fewer creatures in the city. They retreat beyond the outer wall."
+    },
+    {
+     "speaker": "narration",
+     "text": "You help hold what remains of the city behind the inner wall. The survivors leave creatures alone wherever they can."
+    },
+    {
+     "speaker": "tamsin",
+     "text": "They're outside the wall again. I have a theory about why, but I doubt we'll ever know for sure."
+    },
+    {
+     "speaker": "narration",
+     "text": "Some nights you see a brightly coloured, long-limbed creature walking beside the outer wall. It stays outside."
+    }
+   ],
+   "effects": [
+    {
+     "op": "set",
+     "var": "route",
+     "n": 5
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 2,
+     "when": "lean >= 1 and lean <= 3"
+    },
+    {
+     "op": "set",
+     "var": "evacuees",
+     "n": 1,
+     "when": "evacuees >= 1"
+    },
+    {
+     "op": "set",
+     "var": "remnant",
+     "n": 1,
+     "when": "remnant >= 1"
+    }
+   ]
+  },
+  {
+   "id": "survivor",
+   "after": "arena21",
+   "when": "true",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You survive the city's fall."
+    },
+    {
+     "speaker": "narration",
+     "text": "You leave with whoever else has made it through. No one asks what you had to do to get out."
+    },
+    {
+     "speaker": "narration",
+     "text": "You have no idea what you'll tell them if they ever ask."
+    }
+   ],
+   "effects": [
+    {
+     "op": "set",
+     "var": "route",
+     "n": 6
+    },
+    {
+     "op": "set",
+     "var": "lean",
+     "n": 2,
+     "when": "lean >= 1 and lean <= 3"
+    },
+    {
+     "op": "set",
+     "var": "evacuees",
+     "n": 1,
+     "when": "evacuees >= 1"
+    },
+    {
+     "op": "set",
+     "var": "remnant",
+     "n": 1,
+     "when": "remnant >= 1"
+    }
+   ]
+  }
+ ],
+ "endings": [
+  {
+   "id": "someone_awake",
+   "when": "allies >= 2 and truth >= 2",
+   "priority": 5,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The people who answered your call help you carry the injured out of the hole."
+    },
+    {
+     "speaker": "narration",
+     "text": "You explain what the lamp was holding back. When you finish, someone asks who will tend the beacon tonight."
+    },
+    {
+     "speaker": "narration",
+     "text": "With the Keeper gone, nobody knows if the lamp will work. You light it anyway and take turns keeping watch."
+    },
+    {
+     "speaker": "narration",
+     "text": "The ground beneath the centre is quiet. From now on, somebody watches it from the lamp room each night."
+    }
+   ]
+  },
+  {
+   "id": "not_alone",
+   "when": "allies >= 2",
+   "priority": 4,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You emerge from the hole surrounded by the people who came to help. Some are limping, but everyone is talking."
+    },
+    {
+     "speaker": "narration",
+     "text": "Each of you has a different idea about why the fauna came and what the Light Keeper was."
+    },
+    {
+     "speaker": "narration",
+     "text": "Over the next few days, fewer creatures remain in the streets. Some of you stay in the city and others leave."
+    },
+    {
+     "speaker": "narration",
+     "text": "Wherever you decide to go, someone is going with you."
+    }
+   ]
+  },
+  {
+   "id": "the_one_who_knows",
+   "when": "truth >= 2",
+   "priority": 3,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You make your way back up to the street."
+    },
+    {
+     "speaker": "narration",
+     "text": "Few people know what the lamp held back. You try to explain it, but it is a difficult story to believe."
+    },
+    {
+     "speaker": "narration",
+     "text": "You return to the beacon and light the lamp. With the Keeper gone, you have no way of knowing whether it will help."
+    },
+    {
+     "speaker": "narration",
+     "text": "From the lamp room, you watch the streets around the centre."
+    }
+   ]
+  },
+  {
+   "id": "nothing_kneels",
+   "when": "((mercy == 0 and brutality > 0) or (mercy == 1 and brutality > 1) or (mercy == 2 and brutality > 2) or (mercy == 3 and brutality > 3) or (mercy == 4 and brutality > 4) or (mercy == 5 and brutality > 5) or (mercy == 6 and brutality > 6))",
+   "priority": 2,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "You have finished more creatures than you have spared. The opening below you falls silent."
+    },
+    {
+     "speaker": "narration",
+     "text": "The remaining fauna scatter beyond the outer wall and stay outside it."
+    },
+    {
+     "speaker": "narration",
+     "text": "You climb back into quiet streets. The people you pass move out of your way."
+    },
+    {
+     "speaker": "narration",
+     "text": "You clean your tool and sit on the deserted docks for a while."
+    }
+   ]
+  },
+  {
+   "id": "after_the_waking",
+   "when": "true",
+   "priority": 1,
+   "lines": [
+    {
+     "speaker": "narration",
+     "text": "The tremors subside. The remaining fauna make their way beyond the outer wall in small groups."
+    },
+    {
+     "speaker": "narration",
+     "text": "You emerge from beneath the street into daylight."
+    },
+    {
+     "speaker": "narration",
+     "text": "The reason the fauna came remains a mystery. Nobody knows whether they will return."
+    },
+    {
+     "speaker": "narration",
+     "text": "You keep your tool close, whether you remain in the city or leave."
+    }
+   ]
+  }
+ ]
+}

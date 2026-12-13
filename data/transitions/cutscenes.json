@@ -1,0 +1,5207 @@
+{
+ "schema_version": 1,
+ "source": "story-lab 8d993f5, tools/art/cutscenes.py (T19)",
+ "image_dir": "art/cutscenes",
+ "image_px": [
+  1280,
+  720
+ ],
+ "answers": [
+  {
+   "scene": "arena1.won.dell",
+   "answer": "a",
+   "choice": "Help check the neighbouring flats.",
+   "destination": "arena2",
+   "beat": {
+    "image": "beat-arena1-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You knock on the last few doors with Dell."
+     },
+     {
+      "speaker": "narration",
+      "text": "When the people who can travel have gathered, you lead them toward the park path."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena1.won.dell",
+   "answer": "b",
+   "choice": "Ask Dell what happened at the wall.",
+   "destination": "arena2",
+   "beat": {
+    "image": "beat-arena1-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Dell tells you the defence line gave way before anyone on the block knew what was happening."
+     },
+     {
+      "speaker": "narration",
+      "text": "You head for the path out."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena2.won.wait",
+   "answer": "a",
+   "choice": "Turn back for the missing family.",
+   "destination": "arena3",
+   "beat": {
+    "image": "beat-arena2-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You go back to the flats and bring the missing family up to the others."
+     },
+     {
+      "speaker": "narration",
+      "text": "Dell makes room for them before you set off."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena2.won.wait",
+   "answer": "b",
+   "choice": "Keep going. They'll know where to find us.",
+   "destination": "arena3",
+   "beat": {
+    "image": "beat-arena2-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "The group moves on."
+     },
+     {
+      "speaker": "narration",
+      "text": "You leave the path open behind you for the family to catch up."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena2.lost.dell",
+   "answer": "a",
+   "choice": "Carry the person who can't walk.",
+   "destination": "arena3",
+   "beat": {
+    "image": "beat-arena2-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the injured person’s weight until there is someone to help carry them."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena2.lost.dell",
+   "answer": "b",
+   "choice": "Move to the front of the group.",
+   "destination": "arena3",
+   "beat": {
+    "image": "beat-arena2-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You move ahead so the injured have room to follow the path."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena3.finished",
+   "answer": "a",
+   "choice": "Walk at the back with the stragglers.",
+   "destination": "arena4",
+   "beat": {
+    "image": "beat-arena3-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You slow your pace until the people at the back catch up."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena3.spared",
+   "answer": "a",
+   "choice": "Walk at the back with the stragglers.",
+   "destination": "arena4",
+   "beat": {
+    "image": "beat-arena3-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You slow your pace until the people at the back catch up."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena3.finished",
+   "answer": "b",
+   "choice": "Go ahead and clear the way.",
+   "destination": "arena4",
+   "beat": {
+    "image": "beat-arena3-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the road ahead and check the next bend."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena3.spared",
+   "answer": "b",
+   "choice": "Go ahead and clear the way.",
+   "destination": "arena4",
+   "beat": {
+    "image": "beat-arena3-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the road ahead and check the next bend."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena4.spared",
+   "answer": "a",
+   "choice": "Next time I'll finish them all.",
+   "destination": "arena5",
+   "beat": {
+    "image": "beat-arena4-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Halvard gives you a short nod and points out the road beyond the gate."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena4.spared",
+   "answer": "b",
+   "choice": "I'd already stopped it from attacking.",
+   "destination": "arena5",
+   "beat": {
+    "image": "beat-arena4-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Halvard watches the road where the dog disappeared."
+     },
+     {
+      "speaker": "narration",
+      "text": "You turn toward the lake and move on."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena4.finished",
+   "answer": "a",
+   "choice": "Where do you need me?",
+   "destination": "arena5",
+   "beat": {
+    "image": "beat-arena4-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Halvard points you toward the lake road."
+     },
+     {
+      "speaker": "narration",
+      "text": "“Check the crossing."
+     },
+     {
+      "speaker": "narration",
+      "text": "We need that way open.”"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena4.finished",
+   "answer": "b",
+   "choice": "I need to stay with my neighbours.",
+   "destination": "arena5",
+   "beat": {
+    "image": "beat-arena4-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You tell Halvard you need to see your neighbours through."
+     },
+     {
+      "speaker": "narration",
+      "text": "The lake road is the next way out."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena4.lost.halvard",
+   "answer": "a",
+   "choice": "I'll fight alongside you next time.",
+   "destination": "arena5",
+   "beat": {
+    "image": "beat-arena4-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You look over the position Halvard wanted you to hold."
+     },
+     {
+      "speaker": "narration",
+      "text": "She points you toward the next crossing."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena4.lost.halvard",
+   "answer": "b",
+   "choice": "I'll stay with my own people next time.",
+   "destination": "arena5",
+   "beat": {
+    "image": "beat-arena4-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the soldiers to their position and head toward the lake road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.spared",
+   "answer": "a",
+   "choice": "I meant to. Pim, come with me.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin watches the injured fauna disappear."
+     },
+     {
+      "speaker": "narration",
+      "text": "You show Pim where to walk beside you."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.spared",
+   "answer": "b",
+   "choice": "I meant to. Pim, go with the convoy.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin watches the injured fauna disappear."
+     },
+     {
+      "speaker": "narration",
+      "text": "You point Pim toward the people heading for the crossing."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.spared",
+   "answer": "c",
+   "choice": "It got away from me. Pim, stay close.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the road ahead and motion for Pim to follow."
+     },
+     {
+      "speaker": "narration",
+      "text": "You keep your tool ready."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.spared",
+   "answer": "d",
+   "choice": "It got away from me. Pim, go with the convoy.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You point Pim toward the convoy and turn back toward the crossing."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.won.tamsin",
+   "answer": "a",
+   "choice": "Come with me, Pim. Watch how I move.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You show Pim how to keep his tool low while walking and where to stand if something charges."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.won.tamsin",
+   "answer": "b",
+   "choice": "Go with the convoy, Pim.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You make sure Pim finds his way to the people on the road, then head for the crossing."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.won.tamsin",
+   "answer": "c",
+   "choice": "Stick with me, Pim. Let's follow Tamsin.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin checks the path through the reeds."
+     },
+     {
+      "speaker": "narration",
+      "text": "You move after her and show Pim where to walk."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.lost.tamsin",
+   "answer": "a",
+   "choice": "Come on, Pim. You're coming with me.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You show Pim where to walk so he can stay out of the way if another creature comes."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.lost.tamsin",
+   "answer": "b",
+   "choice": "Go with the convoy, Pim.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-09.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You direct Pim toward the convoy before heading for the crossing."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena5.lost.tamsin",
+   "answer": "c",
+   "choice": "Come with me, Pim. We'll stay with Tamsin.",
+   "destination": "arena6",
+   "beat": {
+    "image": "beat-arena5-10.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin takes a moment to check your injuries before you set off together."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.pim",
+   "answer": "a",
+   "choice": "Follow Halvard along the main road.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the main road."
+     },
+     {
+      "speaker": "narration",
+      "text": "It curves away from the lake and climbs toward the quarry."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.route",
+   "answer": "a",
+   "choice": "Follow Halvard along the main road.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the main road."
+     },
+     {
+      "speaker": "narration",
+      "text": "It curves away from the lake and climbs toward the quarry."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.alone",
+   "answer": "a",
+   "choice": "Take the main road with Halvard.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the main road."
+     },
+     {
+      "speaker": "narration",
+      "text": "It curves away from the lake and climbs toward the quarry."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.lost.route",
+   "answer": "a",
+   "choice": "Follow Halvard along the main road.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the main road."
+     },
+     {
+      "speaker": "narration",
+      "text": "It curves away from the lake and climbs toward the quarry."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.pim",
+   "answer": "b",
+   "choice": "Follow Tamsin along the shore road.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the shore until the bank becomes too steep to continue."
+     },
+     {
+      "speaker": "narration",
+      "text": "A track climbs inland toward the quarry."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.route",
+   "answer": "b",
+   "choice": "Follow Tamsin along the shore road.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the shore until the bank becomes too steep to continue."
+     },
+     {
+      "speaker": "narration",
+      "text": "A track climbs inland toward the quarry."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.alone",
+   "answer": "b",
+   "choice": "Head along the shore with Tamsin.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the shore until the bank becomes too steep to continue."
+     },
+     {
+      "speaker": "narration",
+      "text": "A track climbs inland toward the quarry."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.lost.route",
+   "answer": "b",
+   "choice": "Follow Tamsin along the shore road.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the shore until the bank becomes too steep to continue."
+     },
+     {
+      "speaker": "narration",
+      "text": "A track climbs inland toward the quarry."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.pim",
+   "answer": "c",
+   "choice": "Ask the group to decide by a vote.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You keep moving toward the quarry, where the two roads meet."
+     },
+     {
+      "speaker": "narration",
+      "text": "You can settle the argument once you reach the cut."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.route",
+   "answer": "c",
+   "choice": "Ask the group to decide by a vote.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You keep moving toward the quarry, where the two roads meet."
+     },
+     {
+      "speaker": "narration",
+      "text": "You can settle the argument once you reach the cut."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.won.alone",
+   "answer": "c",
+   "choice": "Keep walking without choosing a side yet.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You keep moving toward the quarry, where the two roads meet."
+     },
+     {
+      "speaker": "narration",
+      "text": "You can settle the argument once you reach the cut."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena6.lost.route",
+   "answer": "c",
+   "choice": "Get everyone walking before we argue further.",
+   "destination": "arena7",
+   "beat": {
+    "image": "beat-arena6-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You keep moving toward the quarry, where the two roads meet."
+     },
+     {
+      "speaker": "narration",
+      "text": "You can settle the argument once you reach the cut."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena7.won.pim_finished",
+   "answer": "a",
+   "choice": "Put the stone down, Pim. This is serious.",
+   "destination": "arena8",
+   "beat": {
+    "image": "beat-arena7-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You tell Pim to put the stone down and watch where he steps as you climb."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena7.won.pim_finished",
+   "answer": "b",
+   "choice": "Yes. You finish them when they kneel.",
+   "destination": "arena8",
+   "beat": {
+    "image": "beat-arena7-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You answer his question, then direct him away from the brute and toward the climb."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena7.won.pim_spared",
+   "answer": "a",
+   "choice": "Yes. Let them go once they kneel.",
+   "destination": "arena8",
+   "beat": {
+    "image": "beat-arena7-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You tell Pim to remember what the creature looks like as it leaves."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena7.won.pim_spared",
+   "answer": "b",
+   "choice": "Only the first time they kneel.",
+   "destination": "arena8",
+   "beat": {
+    "image": "beat-arena7-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You explain that he should keep his distance if it approaches again."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena7.won.pim_spared",
+   "answer": "c",
+   "choice": "We'll talk about it when we're safe.",
+   "destination": "arena8",
+   "beat": {
+    "image": "beat-arena7-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You point toward the ridge."
+     },
+     {
+      "speaker": "narration",
+      "text": "There will be time to talk once the road is safe."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena7.won.dell",
+   "answer": "a",
+   "choice": "Help build a stone barrier along the rim.",
+   "destination": "arena8",
+   "beat": {
+    "image": "beat-arena7-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You help stack loose stone along the exposed rim before the convoy moves uphill."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena7.won.dell",
+   "answer": "b",
+   "choice": "Keep watch over the rim by yourself.",
+   "destination": "arena8",
+   "beat": {
+    "image": "beat-arena7-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the rim while the convoy makes its way up the road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena8.won.stragglers",
+   "answer": "a",
+   "choice": "Head back into the quarry for them.",
+   "destination": "arena9",
+   "beat": {
+    "image": "beat-arena8-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You descend far enough to help the stragglers up the slope."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena8.won.convoy",
+   "answer": "a",
+   "choice": "Head back into the quarry for them.",
+   "destination": "arena9",
+   "beat": {
+    "image": "beat-arena8-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You descend far enough to help the stragglers up the slope."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena8.won.stragglers",
+   "answer": "b",
+   "choice": "Leave them and move the others out.",
+   "destination": "arena9",
+   "beat": {
+    "image": "beat-arena8-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You turn toward the lake road with the people who can still move."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena8.won.convoy",
+   "answer": "b",
+   "choice": "Leave them and move the others out.",
+   "destination": "arena9",
+   "beat": {
+    "image": "beat-arena8-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You turn toward the lake road with the people who can still move."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena8.won.stragglers",
+   "answer": "c",
+   "choice": "Try Tamsin's idea. Put the slower walkers in the middle.",
+   "destination": "arena9",
+   "beat": {
+    "image": "beat-arena8-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You rearrange the walking group so those who need more time have people on either side."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena8.lost.stragglers",
+   "answer": "a",
+   "choice": "Return for the people still in the quarry.",
+   "destination": "arena9",
+   "beat": {
+    "image": "beat-arena8-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You double back down the slope and look among the rocks for anyone still there."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena8.lost.stragglers",
+   "answer": "b",
+   "choice": "Leave them and get the others to safety.",
+   "destination": "arena9",
+   "beat": {
+    "image": "beat-arena8-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the quarry and guide whoever can still walk toward the lake."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena8.lost.stragglers",
+   "answer": "c",
+   "choice": "Follow Tamsin's advice. Put the slower walkers in the middle.",
+   "destination": "arena9",
+   "beat": {
+    "image": "beat-arena8-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You try to keep the slower walkers between the others on the descent."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena9.won.halvard",
+   "answer": "a",
+   "choice": "Go back up the road to help the Holdouts.",
+   "destination": "arena10",
+   "beat": {
+    "image": "beat-arena9-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You help the pinned Holdouts get back to their line."
+     },
+     {
+      "speaker": "narration",
+      "text": "By the time you return to the lake road, the convoy has moved on."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena9.won.halvard",
+   "answer": "b",
+   "choice": "I'm considering it. Ask me again at the shore.",
+   "destination": "arena10",
+   "beat": {
+    "image": "beat-arena9-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You agree to speak again at the shore."
+     },
+     {
+      "speaker": "narration",
+      "text": "For now, the route runs along the water."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena9.won.halvard",
+   "answer": "c",
+   "choice": "Let's get the convoy there first. Then we'll talk.",
+   "destination": "arena10",
+   "beat": {
+    "image": "beat-arena9-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You turn toward the shore."
+     },
+     {
+      "speaker": "narration",
+      "text": "The road needs to be clear before anyone can reach it."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena9.lost.halvard",
+   "answer": "a",
+   "choice": "Maybe I should. Let's talk when we reach the shore.",
+   "destination": "arena10",
+   "beat": {
+    "image": "beat-arena9-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take note of Halvard’s offer and head toward the shore to regroup."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena9.lost.halvard",
+   "answer": "b",
+   "choice": "I'm staying with these people. They need me.",
+   "destination": "arena10",
+   "beat": {
+    "image": "beat-arena9-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You turn toward the road the civilians have been using."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena10.won.dell",
+   "answer": "a",
+   "choice": "The shop can wait for you.",
+   "destination": "arena11",
+   "beat": {
+    "image": "beat-arena10-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Dell looks back toward the city for a moment, then turns his attention to the road ahead."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena10.won.dell",
+   "answer": "b",
+   "choice": "You've got people to look after now.",
+   "destination": "arena11",
+   "beat": {
+    "image": "beat-arena10-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Dell checks the people nearest him and adjusts the bags he is carrying."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena10.won.dell",
+   "answer": "c",
+   "choice": "Spend some time walking with the stragglers.",
+   "destination": "arena11",
+   "beat": {
+    "image": "beat-arena10-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You walk at the pace of the people at the rear until they reach the far end of the pier."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.won.both",
+   "answer": "a",
+   "choice": "Halvard's right. We should hunt them down.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the direction the caster disappeared in and take the shore road toward the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.lost.both",
+   "answer": "a",
+   "choice": "I'm with Halvard. We should hunt them down.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the direction the caster disappeared in and take the shore road toward the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.won.both",
+   "answer": "b",
+   "choice": "Tamsin's right. Let them retreat.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the retreating creature alone and follow the road toward the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.lost.both",
+   "answer": "b",
+   "choice": "I'm with Tamsin. Let them retreat.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the retreating creature alone and follow the road toward the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.won.both",
+   "answer": "c",
+   "choice": "I'll decide if we see one again.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the question open until you encounter another creature."
+     },
+     {
+      "speaker": "narration",
+      "text": "The shore road leads to the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.lost.both",
+   "answer": "c",
+   "choice": "I'll decide if we see one again.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the question open until you encounter another creature."
+     },
+     {
+      "speaker": "narration",
+      "text": "The shore road leads to the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.halvard",
+   "answer": "a",
+   "choice": "I'll make sure the next one stays down.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the direction the caster fled and ready your tool for the next encounter."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.halvard",
+   "answer": "b",
+   "choice": "I'll follow your orders.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the shore road toward the hive, watching the places a caster could hide."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.tamsin",
+   "answer": "a",
+   "choice": "Make a note of this one.",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin writes down what she remembers of the creature before you set off."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena11.tamsin",
+   "answer": "b",
+   "choice": "What if we see it again?",
+   "destination": "arena12",
+   "beat": {
+    "image": "beat-arena11-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin says she would need to recognise it first."
+     },
+     {
+      "speaker": "narration",
+      "text": "You continue toward the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.convoy_pim",
+   "answer": "a",
+   "choice": "I'll go to the docks with you.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the dock road with the convoy."
+     },
+     {
+      "speaker": "narration",
+      "text": "The hive has grown across the route, and the only way through runs beneath it."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.convoy",
+   "answer": "a",
+   "choice": "I'll go to the docks with you.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the dock road with the convoy."
+     },
+     {
+      "speaker": "narration",
+      "text": "The hive has grown across the route, and the only way through runs beneath it."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.convoy_pim",
+   "answer": "b",
+   "choice": "Keep going without me. I'm heading back into the city.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the convoy at the fork and turn toward the city."
+     },
+     {
+      "speaker": "narration",
+      "text": "The path back passes through the lower hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.convoy",
+   "answer": "b",
+   "choice": "Keep going without me. I'm heading back into the city.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the convoy at the fork and turn toward the city."
+     },
+     {
+      "speaker": "narration",
+      "text": "The path back passes through the lower hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.convoy_pim",
+   "answer": "c",
+   "choice": "Stay with Dell, Pim. I'm going back into the city.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send Pim toward Dell and take the return path through the lower hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.alone_halvard",
+   "answer": "a",
+   "choice": "Tell me where you need me.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You ask Halvard where the line needs help."
+     },
+     {
+      "speaker": "narration",
+      "text": "The route toward the docks runs beneath the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.alone_halvard",
+   "answer": "b",
+   "choice": "Let me stay by the water a little longer.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You spend a moment by the water, then take the passage beneath the hive to see what remains of the road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.alone",
+   "answer": "a",
+   "choice": "Head back into the city.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You turn back toward the city and take the passage beneath the hive."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena12.alone",
+   "answer": "b",
+   "choice": "Stay a little longer by the water.",
+   "destination": "arena13",
+   "beat": {
+    "image": "beat-arena12-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You stay by the water until you hear movement beneath the hive."
+     },
+     {
+      "speaker": "narration",
+      "text": "You go to see what is blocking the dock road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena13.won.halvard_close",
+   "answer": "a",
+   "choice": "Take me to my position.",
+   "destination": "arena14",
+   "beat": {
+    "image": "beat-arena13-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You climb out of the pit and take the approach Halvard pointed out, on the left side of the cranes."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena13.won.halvard_wary",
+   "answer": "a",
+   "choice": "All right. Give me a position.",
+   "destination": "arena14",
+   "beat": {
+    "image": "beat-arena13-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You climb out of the pit and take the approach Halvard pointed out, on the left side of the cranes."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena13.won.halvard_close",
+   "answer": "b",
+   "choice": "I'll defend the docks. I won't join your line.",
+   "destination": "arena14",
+   "beat": {
+    "image": "beat-arena13-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You climb toward the docks to defend the crossing wherever the fauna approach."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena13.won.halvard_wary",
+   "answer": "b",
+   "choice": "I'll go wherever the fighting is.",
+   "destination": "arena14",
+   "beat": {
+    "image": "beat-arena13-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You climb toward the docks to defend the crossing wherever the fauna approach."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena13.lost.halvard",
+   "answer": "a",
+   "choice": "I'll keep it down there next time.",
+   "destination": "arena14",
+   "beat": {
+    "image": "beat-arena13-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You climb out of the pit and look for a position where you can keep the next pack away from the line."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena13.lost.halvard",
+   "answer": "b",
+   "choice": "I did everything I could.",
+   "destination": "arena14",
+   "beat": {
+    "image": "beat-arena13-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the pit behind and head toward the dock crossing."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena14.won.pim",
+   "answer": "a",
+   "choice": "I saw you. You handled it well.",
+   "destination": "arena15",
+   "beat": {
+    "image": "beat-arena14-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You give Pim a moment to catch his breath before heading along the quay."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena14.won.pim",
+   "answer": "b",
+   "choice": "That's normal. Give it a little time.",
+   "destination": "arena15",
+   "beat": {
+    "image": "beat-arena14-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You show Pim how to loosen his grip on the tool while he catches his breath."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena14.won.pim",
+   "answer": "c",
+   "choice": "Stay behind me during the next fight.",
+   "destination": "arena15",
+   "beat": {
+    "image": "beat-arena14-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You point out where Pim should stand while you check the next yard."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena14.lost.pim",
+   "answer": "a",
+   "choice": "You managed to get back up. Remember that.",
+   "destination": "arena15",
+   "beat": {
+    "image": "beat-arena14-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You give Pim a moment to get his bearings before heading along the quay."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena14.lost.pim",
+   "answer": "b",
+   "choice": "Next time, keep me between you and them.",
+   "destination": "arena15",
+   "beat": {
+    "image": "beat-arena14-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You show Pim where to stay while you check the road ahead."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena15.won.tamsin_spared",
+   "answer": "a",
+   "choice": "I'll help you keep an eye out for it.",
+   "destination": "arena16",
+   "beat": {
+    "image": "beat-arena15-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You make a note of the torn ear and watch the waterline as you move on."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena15.won.tamsin_spared",
+   "answer": "b",
+   "choice": "What if it comes back with the caster?",
+   "destination": "arena16",
+   "beat": {
+    "image": "beat-arena15-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the waterline for movement."
+     },
+     {
+      "speaker": "narration",
+      "text": "Tamsin has no way to tell whether the creature will return."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena15.won.tamsin_spared",
+   "answer": "c",
+   "choice": "You can keep watching. I'll keep my tool ready.",
+   "destination": "arena16",
+   "beat": {
+    "image": "beat-arena15-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You keep your tool ready while Tamsin checks the waterline."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena15.lost.tamsin_lost",
+   "answer": "a",
+   "choice": "Take Tamsin's notebook with you.",
+   "destination": "arena16",
+   "beat": {
+    "image": "beat-arena15-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You gather the notebook and put it somewhere it will stay dry."
+     },
+     {
+      "speaker": "narration",
+      "text": "Then you return to the dock road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena15.lost.tamsin_lost",
+   "answer": "b",
+   "choice": "Return to the line.",
+   "destination": "arena16",
+   "beat": {
+    "image": "beat-arena15-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the cold stores behind and return to the dock road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena15.lost.tamsin",
+   "answer": "a",
+   "choice": "I'll give the next one a chance.",
+   "destination": "arena16",
+   "beat": {
+    "image": "beat-arena15-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You agree to give the next beaten creature time to leave."
+     },
+     {
+      "speaker": "narration",
+      "text": "You head for the dry dock."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena15.lost.tamsin",
+   "answer": "b",
+   "choice": "The next one stays down.",
+   "destination": "arena16",
+   "beat": {
+    "image": "beat-arena15-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You tell Tamsin you intend to finish the next one."
+     },
+     {
+      "speaker": "narration",
+      "text": "You head for the dry dock."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena16.won.sweep",
+   "answer": "a",
+   "choice": "I'll lead the sweep through the cranes.",
+   "destination": "arena17",
+   "beat": {
+    "image": "beat-arena16-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You search the gaps between the cranes, then follow the dock toward the slipway."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena16.lost.sweep",
+   "answer": "a",
+   "choice": "I'll lead the sweep through the cranes.",
+   "destination": "arena17",
+   "beat": {
+    "image": "beat-arena16-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You search the gaps between the cranes, then follow the dock toward the slipway."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena16.won.sweep",
+   "answer": "b",
+   "choice": "I'll fight any that attack us.",
+   "destination": "arena17",
+   "beat": {
+    "image": "beat-arena16-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You keep your tool raised as you pass the cranes, watching for anything that approaches."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena16.lost.sweep",
+   "answer": "b",
+   "choice": "I'll fight any that attack us.",
+   "destination": "arena17",
+   "beat": {
+    "image": "beat-arena16-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You keep your tool raised as you pass the cranes, watching for anything that approaches."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena16.won.sweep",
+   "answer": "c",
+   "choice": "Leave the wounded creatures alone.",
+   "destination": "arena17",
+   "beat": {
+    "image": "beat-arena16-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You give the injured fauna room to retreat and take the route along the water."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena16.lost.sweep",
+   "answer": "c",
+   "choice": "Leave the wounded creatures alone.",
+   "destination": "arena17",
+   "beat": {
+    "image": "beat-arena16-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You give the injured fauna room to retreat and take the route along the water."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.won.spared",
+   "answer": "a",
+   "choice": "Halvard's right. I should have finished it.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the approach to the sea wall, keeping the beast’s movements in mind."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.won.spared",
+   "answer": "b",
+   "choice": "Tamsin's right. It may have understood why I stopped.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the route the beast took into the water before moving on."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.won.spared",
+   "answer": "c",
+   "choice": "We'll find out if we meet it again.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take one last look along the waterline, then head for the sea wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.won.finished",
+   "answer": "a",
+   "choice": "Halvard's right. It could have taught the others.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the route ahead before anything else can come up from the water."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.won.finished",
+   "answer": "b",
+   "choice": "Tamsin's right. I should have given it time.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You pause where the beast stood, then take the road toward the sea wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.won.finished",
+   "answer": "c",
+   "choice": "It's over. Let's move on.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the slipway and head for the sea wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.both",
+   "answer": "a",
+   "choice": "Next time I'll strike before it can study us.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You ready your tool before approaching the next group of fauna."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.both",
+   "answer": "b",
+   "choice": "Next time I'll wait and see what it does.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the next stretch of road for signs of how the fauna are moving."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena17.both",
+   "answer": "c",
+   "choice": "You're both guessing.",
+   "destination": "arena18",
+   "beat": {
+    "image": "beat-arena17-09.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the question unanswered and take the sea wall road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena18.both",
+   "answer": "a",
+   "choice": "Halvard's explanation makes sense to me.",
+   "destination": "arena19",
+   "beat": {
+    "image": "beat-arena18-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the road toward the beacon, ready for anything guarding the approach."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena18.both",
+   "answer": "b",
+   "choice": "Tamsin's explanation makes sense to me.",
+   "destination": "arena19",
+   "beat": {
+    "image": "beat-arena18-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the light above the docks, looking for anything that might support Tamsin’s guess."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena18.both",
+   "answer": "c",
+   "choice": "We can argue later. Let's get up there.",
+   "destination": "arena19",
+   "beat": {
+    "image": "beat-arena18-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the argument for later and take the path toward the beacon."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena18.halvard",
+   "answer": "a",
+   "choice": "Let's kill it.",
+   "destination": "arena19",
+   "beat": {
+    "image": "beat-arena18-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You head toward the beacon to confront the creature in the lamp room."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena18.halvard",
+   "answer": "b",
+   "choice": "We need to secure the way in first.",
+   "destination": "arena19",
+   "beat": {
+    "image": "beat-arena18-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the path along the docks before approaching the beacon."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena18.tamsin",
+   "answer": "a",
+   "choice": "Keep near me as we climb.",
+   "destination": "arena19",
+   "beat": {
+    "image": "beat-arena18-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You check the path ahead so Tamsin can follow at a safe distance."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena18.tamsin",
+   "answer": "b",
+   "choice": "Put that theory in your notebook.",
+   "destination": "arena19",
+   "beat": {
+    "image": "beat-arena18-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin adds her guess to the notebook before you take the dock road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena19.won.pim",
+   "answer": "a",
+   "choice": "Yes. We're heading to the beacon.",
+   "destination": "arena20",
+   "beat": {
+    "image": "beat-arena19-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You point out the beacon and the path along the last dock."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena19.won.pim",
+   "answer": "b",
+   "choice": "You did well enough, Pim.",
+   "destination": "arena20",
+   "beat": {
+    "image": "beat-arena19-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You acknowledge Pim’s effort, then turn toward the beacon."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena19.won.pim",
+   "answer": "c",
+   "choice": "Keep close to me on the stairs.",
+   "destination": "arena20",
+   "beat": {
+    "image": "beat-arena19-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You show Pim the approach to the beacon and where to wait while you clear it."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena19.won.dell",
+   "answer": "a",
+   "choice": "Look after them, Dell.",
+   "destination": "arena20",
+   "beat": {
+    "image": "beat-arena19-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave Dell to count the people at the dock and head toward the beacon."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena19.won.dell",
+   "answer": "b",
+   "choice": "Count me as one of you.",
+   "destination": "arena20",
+   "beat": {
+    "image": "beat-arena19-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Dell gives you a nod."
+     },
+     {
+      "speaker": "narration",
+      "text": "You take the path toward the beacon to keep the approach safe."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena19.lost.holdouts",
+   "answer": "a",
+   "choice": "Get some rest. I'll cover the gap.",
+   "destination": "arena20",
+   "beat": {
+    "image": "beat-arena19-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the gap while the wounded are moved away from the dock."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena19.lost.holdouts",
+   "answer": "b",
+   "choice": "I'll take a plate, thanks.",
+   "destination": "arena20",
+   "beat": {
+    "image": "beat-arena19-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take a moment to eat, then head along the last dock toward the beacon."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route1",
+   "answer": "a",
+   "choice": "See where the dogs are headed.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the dogs long enough to see them turn toward the same streets."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route1",
+   "answer": "b",
+   "choice": "Light a signal fire for survivors.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You light a signal fire by the wall and wait long enough for the smoke to rise."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route1",
+   "answer": "c",
+   "choice": "Follow the road toward the centre.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the wall road toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route2",
+   "answer": "a",
+   "choice": "Call the Holdouts to your side.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You ask the Holdouts to spread word along the wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route2",
+   "answer": "b",
+   "choice": "Ask Halvard what might be beneath the hive.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Halvard looks toward the hive."
+     },
+     {
+      "speaker": "narration",
+      "text": "“We cleared what we could see."
+     },
+     {
+      "speaker": "narration",
+      "text": "Could be more underneath.”"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route2",
+   "answer": "c",
+   "choice": "Leave the Holdouts here and go ahead.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the Holdouts to watch the road behind you and move toward the gatehouse."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route3",
+   "answer": "a",
+   "choice": "Lead the Holdouts toward the gatehouse.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You point the Holdouts toward the gatehouse and the road into the city."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route3",
+   "answer": "b",
+   "choice": "Study the fauna before setting out.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the fauna move past the wall."
+     },
+     {
+      "speaker": "narration",
+      "text": "Even the ones within reach turn toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route3",
+   "answer": "c",
+   "choice": "Leave them at the wall and go ahead.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-09.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the Holdouts to keep the line and move ahead."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route4_pim",
+   "answer": "a",
+   "choice": "Send word to Dell for volunteers.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-10.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send word toward the ferry landing, asking Dell to call for volunteers."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route4",
+   "answer": "a",
+   "choice": "Send word to Dell for volunteers.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-10.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send word toward the ferry landing, asking Dell to call for volunteers."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route4_pim",
+   "answer": "b",
+   "choice": "Study the creatures with Tamsin.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-11.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You and Tamsin watch the dogs pass along the wall, in the same direction as the creatures that turned back at the shore."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route4",
+   "answer": "b",
+   "choice": "Study the creatures with Tamsin.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-11.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You and Tamsin watch the dogs pass along the wall, in the same direction as the creatures that turned back at the shore."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route4_pim",
+   "answer": "c",
+   "choice": "Follow the wall road with Tamsin.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-12.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You and Tamsin follow the wall road toward the gatehouse."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route4",
+   "answer": "c",
+   "choice": "Follow the wall road with Tamsin.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-12.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You and Tamsin follow the wall road toward the gatehouse."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route5",
+   "answer": "a",
+   "choice": "Track the fauna with Tamsin.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-13.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You and Tamsin follow the tracks along the wall, keeping clear of the creatures as they turn toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route5",
+   "answer": "b",
+   "choice": "Send word to the shore camp for volunteers.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-14.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send word back toward the shore camp for anyone willing to fight."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route5",
+   "answer": "c",
+   "choice": "Head straight toward the gatehouse.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-15.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You turn away from the shore road and head toward the gatehouse."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route6",
+   "answer": "a",
+   "choice": "Trail the fauna toward the gatehouse.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-16.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the fauna pass through the wall road and follow the direction they take."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route6",
+   "answer": "b",
+   "choice": "Call for anyone still in the city.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-17.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call toward the buildings along the wall road as you pass."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena22.route6",
+   "answer": "c",
+   "choice": "Head toward the gatehouse without investigating.",
+   "destination": "arena23",
+   "beat": {
+    "image": "beat-arena22-18.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the wall toward the gatehouse without stopping."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.won.tamsin",
+   "answer": "a",
+   "choice": "Ask what the drifters might be leading them toward.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin watches another drifter circle back."
+     },
+     {
+      "speaker": "narration",
+      "text": "“Could be something inside the wall."
+     },
+     {
+      "speaker": "narration",
+      "text": "I’d like to get closer.”"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.won.tamsin",
+   "answer": "b",
+   "choice": "Call for fighters to join you.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call down the road for anyone who can use a tool."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.won.tamsin",
+   "answer": "c",
+   "choice": "Continue along the road.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the road along the wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.won.halvard",
+   "answer": "a",
+   "choice": "Ask Halvard to send runners for reinforcements.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Halvard sends word back along the road."
+     },
+     {
+      "speaker": "narration",
+      "text": "You move toward the breach."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.won.halvard",
+   "answer": "b",
+   "choice": "Study the drifters' flight path.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the drifters circle above the wall."
+     },
+     {
+      "speaker": "narration",
+      "text": "Their flight takes them toward the opening."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.won.halvard",
+   "answer": "c",
+   "choice": "Press on along the road.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the gatehouse behind and move along the wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.lost.allies",
+   "answer": "a",
+   "choice": "Track the drifters as they fly off.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the retreating drifters until they disappear toward the breach."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.lost.allies",
+   "answer": "b",
+   "choice": "Call out for help from anyone within earshot.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call toward the road behind you before leaving the gatehouse."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.fallback",
+   "answer": "b",
+   "choice": "Call out for anyone within earshot.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call toward the road behind you before leaving the gatehouse."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.lost.allies",
+   "answer": "c",
+   "choice": "Continue toward the wall.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-09.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You move along the wall toward the gap."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.fallback",
+   "answer": "a",
+   "choice": "Observe the direction of their flight.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-10.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the drifters fly along the wall toward the opening."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena23.fallback",
+   "answer": "c",
+   "choice": "Head toward the gate.",
+   "destination": "arena24",
+   "beat": {
+    "image": "beat-arena23-11.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the gatehouse and follow the wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.won.call",
+   "answer": "a",
+   "choice": "Call the Holdouts to the gate.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call back toward the Holdouts’ line and give them the direction you are taking."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.won.call",
+   "answer": "b",
+   "choice": "Call for Dell and anyone able to fight.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send word toward the convoy, asking Dell to pass it to anyone able to fight."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.won.call",
+   "answer": "c",
+   "choice": "Get a message to Tamsin.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send word for Tamsin, with the inner gate as the next place to look."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.won.call",
+   "answer": "d",
+   "choice": "Enter the city without waiting for help.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You enter the city before anyone can answer."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.won.call",
+   "answer": "e",
+   "choice": "Send runners to call for volunteers.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send word back along the wall asking for anyone able to fight."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.lost.allies",
+   "answer": "a",
+   "choice": "Light a signal fire on the wall.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You light a signal fire where it can be seen along the wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.lost.allies",
+   "answer": "b",
+   "choice": "Continue into the city.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the breach behind and head into the city."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.fallback",
+   "answer": "a",
+   "choice": "Light a signal fire at the gate.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You light a signal fire at the gate where people on the wall road can see it."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena24.fallback",
+   "answer": "b",
+   "choice": "Pass through the gate.",
+   "destination": "arena25",
+   "beat": {
+    "image": "beat-arena24-09.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You pass through the opening and head into the city."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.tamsin",
+   "answer": "a",
+   "choice": "Observe the next hush with her.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Tamsin asks you to watch the space around the next hush before you strike."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.tamsin",
+   "answer": "b",
+   "choice": "Send word that you need more fighters.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send word along the road that you are heading toward the market."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.tamsin",
+   "answer": "c",
+   "choice": "Drive off any others you encounter.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You ready your tool and look for the next hush along the street."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.halvard",
+   "answer": "a",
+   "choice": "Trail the creature that fled.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the direction the creature fled, keeping it in sight while you can."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.halvard",
+   "answer": "b",
+   "choice": "Ask Halvard to call in the remaining fighters.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "Halvard sends a call back toward the wall."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.halvard",
+   "answer": "c",
+   "choice": "Make the next hush your first target.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch for the bright creature before approaching the other fauna."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.lost.allies",
+   "answer": "a",
+   "choice": "Trail the fleeing hush.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You keep the fleeing hush in sight as it moves into the streets."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.lost.allies",
+   "answer": "b",
+   "choice": "Continue through the streets.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the gate and follow the road toward the market."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.fallback",
+   "answer": "a",
+   "choice": "Trail the fleeing creature.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-09.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the direction the creature fled, toward the old market."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.fallback",
+   "answer": "b",
+   "choice": "Call for anyone willing to join you.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-10.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call back toward the inner gate before entering the market."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena25.fallback",
+   "answer": "c",
+   "choice": "Leave it to run.",
+   "destination": "arena26",
+   "beat": {
+    "image": "beat-arena25-11.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You give the creature room to flee, then take the street toward the market."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.spared",
+   "answer": "a",
+   "choice": "Track the stalkers you left alive.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You watch the stalkers’ retreat."
+     },
+     {
+      "speaker": "narration",
+      "text": "They all take the streets leading toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.spared",
+   "answer": "b",
+   "choice": "Call for more people to help.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call back toward the inner gate and tell anyone listening where you are going."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.spared",
+   "answer": "c",
+   "choice": "Continue through the old streets.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You pass through the stalls and take the road toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.finished",
+   "answer": "a",
+   "choice": "Trail the fleeing hush.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the glow of the fleeing hush as far as the next street."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.finished",
+   "answer": "b",
+   "choice": "Send word to anyone willing to help.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You send a call back along the market road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.finished",
+   "answer": "c",
+   "choice": "Continue through the old streets.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You move through the stalls toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.lost.allies",
+   "answer": "a",
+   "choice": "Listen for the retreating stalkers.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You listen at the end of the street."
+     },
+     {
+      "speaker": "narration",
+      "text": "Movement beyond the stalls draws you toward the sunken ground."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.lost.allies",
+   "answer": "b",
+   "choice": "Continue toward the centre.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You move toward the centre without stopping at the market."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.fallback",
+   "answer": "a",
+   "choice": "Track the hush through the streets.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-09.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You follow the hush’s glow through the streets until it vanishes toward the square."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.fallback",
+   "answer": "b",
+   "choice": "Call for reinforcements.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-10.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call for help before taking the road out of the market."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena26.fallback",
+   "answer": "c",
+   "choice": "Continue toward the centre.",
+   "destination": "arena27",
+   "beat": {
+    "image": "beat-arena26-11.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the street that leads toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena27.hint",
+   "answer": "a",
+   "choice": "Press a hand against the wall and listen.",
+   "destination": "arena28",
+   "beat": {
+    "image": "beat-arena27-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You place a hand against the wall."
+     },
+     {
+      "speaker": "narration",
+      "text": "The vibration grows stronger toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena27.hint",
+   "answer": "b",
+   "choice": "Call for anyone willing to join you.",
+   "destination": "arena28",
+   "beat": {
+    "image": "beat-arena27-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call back toward the market, then leave the underpass behind."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena27.hint",
+   "answer": "c",
+   "choice": "Continue past the underpass.",
+   "destination": "arena28",
+   "beat": {
+    "image": "beat-arena27-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the underpass and follow the street toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena27.lost.allies",
+   "answer": "a",
+   "choice": "Listen for the tremor beneath you.",
+   "destination": "arena28",
+   "beat": {
+    "image": "beat-arena27-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You stop long enough to feel which direction the tremor is strongest."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena27.lost.allies",
+   "answer": "b",
+   "choice": "Continue past the underpass.",
+   "destination": "arena28",
+   "beat": {
+    "image": "beat-arena27-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the road past the underpass toward the centre."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena27.fallback",
+   "answer": "a",
+   "choice": "Listen for the tremor beneath you.",
+   "destination": "arena28",
+   "beat": {
+    "image": "beat-arena27-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You feel another tremor beneath the street."
+     },
+     {
+      "speaker": "narration",
+      "text": "The ground toward the centre shakes more strongly."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena27.fallback",
+   "answer": "b",
+   "choice": "Call for anyone willing to join you.",
+   "destination": "arena28",
+   "beat": {
+    "image": "beat-arena27-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call back toward the market before moving on."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena27.fallback",
+   "answer": "c",
+   "choice": "Continue past the underpass.",
+   "destination": "arena28",
+   "beat": {
+    "image": "beat-arena27-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the underpass behind and follow the street."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.allies3",
+   "answer": "a",
+   "choice": "Peer into the opening at the centre.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You study the opening from the road."
+     },
+     {
+      "speaker": "narration",
+      "text": "The ground shifts at its edge."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.allies3",
+   "answer": "b",
+   "choice": "Advance toward the centre.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You advance toward the broken road with your tool ready."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.holdouts",
+   "answer": "a",
+   "choice": "Peer into the opening.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You study the opening from the road."
+     },
+     {
+      "speaker": "narration",
+      "text": "The paving at its edge moves."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.convoy",
+   "answer": "a",
+   "choice": "Peer into the opening.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You study the opening from the road."
+     },
+     {
+      "speaker": "narration",
+      "text": "The paving at its edge moves."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.holdouts",
+   "answer": "b",
+   "choice": "Call for anyone else who can reach you.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call back along the street for anyone who can still reach you."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.convoy",
+   "answer": "b",
+   "choice": "Call for anyone else who can reach you.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call back along the street for anyone who can still reach you."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.holdouts",
+   "answer": "c",
+   "choice": "Advance toward the centre.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the road to the opening."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.convoy",
+   "answer": "c",
+   "choice": "Advance toward the centre.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You take the road to the opening."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.lost.allies",
+   "answer": "a",
+   "choice": "Listen to the sound rising from the opening.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You stop at the corner and listen."
+     },
+     {
+      "speaker": "narration",
+      "text": "The sound is coming from beneath the broken road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.lost.allies",
+   "answer": "b",
+   "choice": "Advance toward the centre.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You leave the corner and approach the opening."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.fallback",
+   "answer": "a",
+   "choice": "Peer into the opening.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You look toward the opening and watch the broken paving move."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.fallback",
+   "answer": "b",
+   "choice": "Call out for help behind you.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-09.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call up the street before approaching the broken road."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena28.fallback",
+   "answer": "c",
+   "choice": "Advance toward the centre.",
+   "destination": "arena29",
+   "beat": {
+    "image": "beat-arena28-10.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You advance toward the opening."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.truth",
+   "answer": "a",
+   "choice": "Call for help from farther up the street.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-01.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You call back along the street for anyone within reach before taking the way down."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.truth",
+   "answer": "b",
+   "choice": "Descend into the hole.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-02.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You steady yourself at the edge and look for somewhere to put your feet."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.tamsin",
+   "answer": "a",
+   "choice": "Peer into the opening with her.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-03.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You look down into the opening with Tamsin."
+     },
+     {
+      "speaker": "narration",
+      "text": "The movement below is too large to make out in the dark."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.tamsin",
+   "answer": "b",
+   "choice": "Descend into the hole.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-04.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You steady yourself at the edge and start down."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.halvard",
+   "answer": "a",
+   "choice": "Examine the opening before descending.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-05.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You study the broken paving and look for a way down."
+     },
+     {
+      "speaker": "narration",
+      "text": "The movement below continues."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.halvard",
+   "answer": "b",
+   "choice": "Descend into the hole.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You find a foothold in the broken road and begin to descend."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.lost.allies",
+   "answer": "b",
+   "choice": "Descend into the hole.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You find a foothold in the broken road and begin to descend."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.fallback",
+   "answer": "b",
+   "choice": "Descend into the hole.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-06.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You find a foothold in the broken road and begin to descend."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.lost.allies",
+   "answer": "a",
+   "choice": "Pause at the edge and listen.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-07.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You listen at the edge."
+     },
+     {
+      "speaker": "narration",
+      "text": "A low sound rises through the ground beneath you."
+     }
+    ]
+   }
+  },
+  {
+   "scene": "arena29.fallback",
+   "answer": "a",
+   "choice": "Peer into the darkness below.",
+   "destination": "arena30",
+   "beat": {
+    "image": "beat-arena29-08.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You lean over the opening."
+     },
+     {
+      "speaker": "narration",
+      "text": "Something shifts in the darkness below."
+     }
+    ]
+   }
+  }
+ ],
+ "arrivals": [
+  {
+   "source": "arena1",
+   "destination": "arena2",
+   "title": "The overlook",
+   "stills": [
+    {
+     "image": "arrive-arena2-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You leave the buildings by the path above the lake."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena2-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Three dogs come out of the trees at the overlook."
+      },
+      {
+       "speaker": "narration",
+       "text": "They spread out across the path."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena2",
+   "destination": "arena3",
+   "title": "The lakeside steps",
+   "stills": [
+    {
+     "image": "arrive-arena3-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The path down to the water runs past a badly wounded large dog."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena3-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You approach it with your tool ready."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena3",
+   "destination": "arena4",
+   "title": "The north gate",
+   "stills": [
+    {
+     "image": "arrive-arena4-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The road from the lake leads to the north gate."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena4-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A pack moves between the stopped carts and the opening."
+      },
+      {
+       "speaker": "narration",
+       "text": "You have to get past it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena4",
+   "destination": "arena5",
+   "title": "The reed bank",
+   "stills": [
+    {
+     "image": "arrive-arena5-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Beyond the gate the road bends along the water."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena5-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Two pups come running through the reeds, and a caster rises behind them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena5",
+   "destination": "arena6",
+   "title": "The causeway",
+   "stills": [
+    {
+     "image": "arrive-arena6-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The reed bank narrows to a raised causeway."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena6-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A caster waits on the crossing with two large dogs."
+      },
+      {
+       "speaker": "narration",
+       "text": "There is little room to go around them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena6",
+   "destination": "arena7",
+   "title": "The quarry road",
+   "stills": [
+    {
+     "image": "arrive-arena7-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The roads meet at the quarry cut."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena7-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Two brutes slide into the narrow passage as you approach."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena7",
+   "destination": "arena8",
+   "title": "The ridge",
+   "stills": [
+    {
+     "image": "arrive-arena8-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The road climbs the quarry wall."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena8-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "At the top, two stalkers step into view with a brute behind them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena8",
+   "destination": "arena9",
+   "title": "The pumphouse",
+   "stills": [
+    {
+     "image": "arrive-arena9-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Below the ridge, the road descends to the old pumphouse."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena9-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A brute stands at the door while smaller fauna circle the building."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena9",
+   "destination": "arena10",
+   "title": "The pier",
+   "stills": [
+    {
+     "image": "arrive-arena10-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The pier is the crossing toward the gasworks."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena10-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A heavy brute and two dogs block the boards ahead."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena10",
+   "destination": "arena11",
+   "title": "The gasworks",
+   "stills": [
+    {
+     "image": "arrive-arena11-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "At the other end of the pier, the gasworks yard opens up."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena11-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A caster watches from behind a heavy brute and two scouts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena11",
+   "destination": "arena12",
+   "title": "The hive",
+   "stills": [
+    {
+     "image": "arrive-arena12-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The road ends at a hive built across the shore."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena12-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Its warden steps out as you approach the passage."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena12",
+   "destination": "arena13",
+   "title": "The brood pit",
+   "stills": [
+    {
+     "image": "arrive-arena13-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The passage through the hive opens above a deep pit."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena13-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A four-armed beast climbs out and blocks the way."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena13",
+   "destination": "arena14",
+   "title": "The cranes",
+   "stills": [
+    {
+     "image": "arrive-arena14-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Beyond the pit, the road emerges among the dock cranes."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena14-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A pack of pups gathers beneath them, and a larger dog waits behind."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena14",
+   "destination": "arena15",
+   "title": "The cold store",
+   "stills": [
+    {
+     "image": "arrive-arena15-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The quay runs between the cold stores."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena15-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Two young beasts hold the yard, with a storm caster at the far end."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena15",
+   "destination": "arena16",
+   "title": "The dry dock",
+   "stills": [
+    {
+     "image": "arrive-arena16-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The next crossing is the dry dock."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena16-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "An iron brute stands between the ramps, with stalkers moving along both sides."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena16",
+   "destination": "arena17",
+   "title": "The slipway",
+   "stills": [
+    {
+     "image": "arrive-arena17-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You follow the quay to the slipway."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena17-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "An old beast comes out of the water as two pups approach from behind."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena17",
+   "destination": "arena18",
+   "title": "The sea wall",
+   "stills": [
+    {
+     "image": "arrive-arena18-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The sea wall leads toward the beacon."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena18-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Scouts have spread across it, and storm casters cover the approach from farther back."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena18",
+   "destination": "arena19",
+   "title": "The ferry ramp",
+   "stills": [
+    {
+     "image": "arrive-arena19-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The path to the beacon passes the ferry ramp."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena19-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Two pack leaders move out beside a heavy brute, and a young beast closes from behind."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena19",
+   "destination": "arena20",
+   "title": "The lighthouse",
+   "stills": [
+    {
+     "image": "arrive-arena20-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "At the end of the docks, the beacon door is within sight."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena20-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A warden and two young beasts stand between you and it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena20",
+   "destination": "arena21",
+   "title": "The lamp room",
+   "stills": [
+    {
+     "image": "arrive-arena21-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You climb the last flight."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena21-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Light spills through the doorway, and the creature inside turns toward you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena22",
+   "destination": "arena23",
+   "title": "The gatehouse",
+   "stills": [
+    {
+     "image": "arrive-arena23-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You follow the wall road to the ruined gatehouse."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena23-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Drifters circle its open roof, and casters block the passage below."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena23",
+   "destination": "arena24",
+   "title": "The breach",
+   "stills": [
+    {
+     "image": "arrive-arena24-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Farther along the wall, a breach opens onto the city."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena24-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna gather in the gap, with more coming up behind them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena24",
+   "destination": "arena25",
+   "title": "The inner gate",
+   "stills": [
+    {
+     "image": "arrive-arena25-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You cross the outer streets toward the inner gate."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena25-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The air grows still around a bright creature, and dogs gather near it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena25",
+   "destination": "arena26",
+   "title": "The old market",
+   "stills": [
+    {
+     "image": "arrive-arena26-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The streets beyond the gate lead into the old market."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena26-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Stalkers wait between the stalls beside another hush."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena26",
+   "destination": "arena27",
+   "title": "The sunken square",
+   "stills": [
+    {
+     "image": "arrive-arena27-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The street drops into a sunken square."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena27-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Sand shifts beneath the paving, and a brood mother waits farther down the slope."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena27",
+   "destination": "arena28",
+   "title": "The last street",
+   "stills": [
+    {
+     "image": "arrive-arena28-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Beyond the flooded underpass, one street leads directly toward the centre."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena28-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna fill the road and more arrive behind them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena28",
+   "destination": "arena29",
+   "title": "The edge of the centre",
+   "stills": [
+    {
+     "image": "arrive-arena29-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You reach the broken road at the centre."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena29-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "An elder beast, a lamp warden and a brood mother stand around the opening."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "source": "arena29",
+   "destination": "arena30",
+   "title": "The swarm’s mother",
+   "stills": [
+    {
+     "image": "arrive-arena30-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You climb down through the opening."
+      },
+      {
+       "speaker": "narration",
+       "text": "The ground moves under your feet, and an immense shape rises from the dark."
+      }
+     ]
+    },
+    {
+     "image": "arrive-arena30-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "If it reaches the streets above, the roads may collapse."
+      },
+      {
+       "speaker": "narration",
+       "text": "You step into its path."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "route_edges": [
+  {
+   "route": "alone_at_the_light",
+   "source": "arena21_interlude",
+   "destination": "act3_light_1",
+   "stills": [
+    {
+     "image": "route-alone-at-the-light-arena21-interlude-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You take up a position on the beacon stair."
+      }
+     ]
+    },
+    {
+     "image": "route-alone-at-the-light-arena21-interlude-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Dogs are climbing toward the lamp, and the stair is the only way up."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "alone_at_the_light",
+   "source": "act3_light_1",
+   "destination": "act3_light_fish",
+   "stills": [
+    {
+     "image": "route-alone-at-the-light-act3-light-1-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Movement at the foot of the beacon catches your eye."
+      },
+      {
+       "speaker": "narration",
+       "text": "Something is cutting through the sand toward the stairs."
+      }
+     ]
+    },
+    {
+     "image": "route-alone-at-the-light-act3-light-1-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You go down to meet it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "alone_at_the_light",
+   "source": "act3_light_fish",
+   "destination": "act3_light_2",
+   "stills": [
+    {
+     "image": "route-alone-at-the-light-act3-light-fish-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You return to the beacon before anything else can climb it."
+      }
+     ]
+    },
+    {
+     "image": "route-alone-at-the-light-act3-light-fish-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "On the gallery, two casters take position by the rail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "alone_at_the_light",
+   "source": "act3_light_2",
+   "destination": "act3_light_3",
+   "stills": [
+    {
+     "image": "route-alone-at-the-light-act3-light-2-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You go back toward the lamp room."
+      }
+     ]
+    },
+    {
+     "image": "route-alone-at-the-light-act3-light-2-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Footsteps sound on the stair behind you, and something gold and black emerges onto the landing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "alone_at_the_light",
+   "source": "act3_light_3",
+   "destination": "arena22",
+   "stills": [
+    {
+     "image": "route-alone-at-the-light-act3-light-3-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The beacon is still lit when a tremor shakes the glass."
+      },
+      {
+       "speaker": "narration",
+       "text": "Fauna below turn away from the light and run toward the city."
+      }
+     ]
+    },
+    {
+     "image": "route-alone-at-the-light-act3-light-3-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You follow the wall road to find out why."
+      }
+     ]
+    },
+    {
+     "image": "route-wallroad.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna crowd the wall road ahead."
+      },
+      {
+       "speaker": "narration",
+       "text": "A creature swoops over the dogs as you approach."
+      },
+      {
+       "speaker": "narration",
+       "text": "You cannot get through without a fight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "hollow_city",
+   "source": "arena21_interlude",
+   "destination": "act3_hollow_1",
+   "stills": [
+    {
+     "image": "route-hollow-city-arena21-interlude-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You head inland from the beacon toward the hive."
+      }
+     ]
+    },
+    {
+     "image": "route-hollow-city-arena21-interlude-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The market is the first crossing, and pups gather beneath its empty stalls."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "hollow_city",
+   "source": "act3_hollow_1",
+   "destination": "act3_hollow_2",
+   "stills": [
+    {
+     "image": "route-hollow-city-act3-hollow-1-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The market road runs into the tram yard."
+      }
+     ]
+    },
+    {
+     "image": "route-hollow-city-act3-hollow-1-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The stopped trams leave narrow gaps, and stalkers move between their open doors."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "hollow_city",
+   "source": "act3_hollow_2",
+   "destination": "act3_hollow_3",
+   "stills": [
+    {
+     "image": "route-hollow-city-act3-hollow-2-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Beyond the tram yard you find a passage into the hive."
+      }
+     ]
+    },
+    {
+     "image": "route-hollow-city-act3-hollow-2-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Heat rises through the opening, and a brood mother moves in the dark."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "hollow_city",
+   "source": "act3_hollow_3",
+   "destination": "arena22",
+   "stills": [
+    {
+     "image": "route-hollow-city-act3-hollow-3-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The streets shake as you leave the hive."
+      },
+      {
+       "speaker": "narration",
+       "text": "Fauna begin moving toward the centre again."
+      }
+     ]
+    },
+    {
+     "image": "route-hollow-city-act3-hollow-3-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The streets near the hive buckle, so you retreat along the outer wall road to find another way toward the centre."
+      }
+     ]
+    },
+    {
+     "image": "route-wallroad.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna crowd the wall road ahead."
+      },
+      {
+       "speaker": "narration",
+       "text": "A creature swoops over the dogs as you approach."
+      },
+      {
+       "speaker": "narration",
+       "text": "You cannot get through without a fight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "stay_and_clear",
+   "source": "arena21_interlude",
+   "destination": "act3_clear_1",
+   "stills": [
+    {
+     "image": "route-stay-and-clear-arena21-interlude-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You return to the barricades and take the first stretch of road beyond them."
+      }
+     ]
+    },
+    {
+     "image": "route-stay-and-clear-arena21-interlude-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A brute stands where the Holdouts need to advance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "stay_and_clear",
+   "source": "act3_clear_1",
+   "destination": "act3_clear_2",
+   "stills": [
+    {
+     "image": "route-stay-and-clear-act3-clear-1-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The Holdouts extend their line behind you."
+      }
+     ]
+    },
+    {
+     "image": "route-stay-and-clear-act3-clear-1-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You continue toward the open inner gate before another pack can occupy it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "stay_and_clear",
+   "source": "act3_clear_2",
+   "destination": "act3_clear_3",
+   "stills": [
+    {
+     "image": "route-stay-and-clear-act3-clear-2-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The streets around the hive are within reach."
+      }
+     ]
+    },
+    {
+     "image": "route-stay-and-clear-act3-clear-2-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You take the passage inward, where a brood mother guards the entrance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "stay_and_clear",
+   "source": "act3_clear_3",
+   "destination": "arena22",
+   "stills": [
+    {
+     "image": "route-stay-and-clear-act3-clear-3-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The lamps along the wall sway as the street shakes."
+      },
+      {
+       "speaker": "narration",
+       "text": "The fauna turn toward the centre."
+      }
+     ]
+    },
+    {
+     "image": "route-stay-and-clear-act3-clear-3-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You head along the outer wall road to see where they are gathering."
+      }
+     ]
+    },
+    {
+     "image": "route-wallroad.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna crowd the wall road ahead."
+      },
+      {
+       "speaker": "narration",
+       "text": "A creature swoops over the dogs as you approach."
+      },
+      {
+       "speaker": "narration",
+       "text": "You cannot get through without a fight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "leave_together",
+   "source": "arena21_interlude",
+   "destination": "act3_ferry_1",
+   "stills": [
+    {
+     "image": "route-leave-together-arena21-interlude-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You make your way from the beacon to the ferry queue."
+      }
+     ]
+    },
+    {
+     "image": "route-leave-together-arena21-interlude-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Dogs approach the people still waiting to board, and a caster watches from the cranes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "leave_together",
+   "source": "act3_ferry_1",
+   "destination": "act3_ferry_2",
+   "stills": [
+    {
+     "image": "route-leave-together-act3-ferry-1-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The ferry pulls away from the docks."
+      }
+     ]
+    },
+    {
+     "image": "route-leave-together-act3-ferry-1-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Far from the quay, you hear claws scrape against the deck as young beasts climb aboard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "leave_together",
+   "source": "act3_ferry_2",
+   "destination": "act3_ferry_fish",
+   "stills": [
+    {
+     "image": "route-leave-together-act3-ferry-2-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The ferry makes a brief stop at a sandbar to take on water."
+      }
+     ]
+    },
+    {
+     "image": "route-leave-together-act3-ferry-2-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Tracks appear in the sand beside the landing, and a burrower circles underfoot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "leave_together",
+   "source": "act3_ferry_fish",
+   "destination": "act3_ferry_3",
+   "stills": [
+    {
+     "image": "route-leave-together-act3-ferry-fish-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The ferry leaves the sandbar and continues toward the far shore."
+      }
+     ]
+    },
+    {
+     "image": "route-leave-together-act3-ferry-fish-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "An old beast follows the wake, and a caster rises beside it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "leave_together",
+   "source": "act3_ferry_3",
+   "destination": "arena22",
+   "stills": [
+    {
+     "image": "route-leave-together-act3-ferry-3-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Across the water, the beacon flickers as the ground shakes."
+      },
+      {
+       "speaker": "narration",
+       "text": "The fauna turn back toward the city."
+      }
+     ]
+    },
+    {
+     "image": "route-leave-together-act3-ferry-3-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You return by ferry to find out what drew them there."
+      }
+     ]
+    },
+    {
+     "image": "route-wallroad.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna crowd the wall road ahead."
+      },
+      {
+       "speaker": "narration",
+       "text": "A creature swoops over the dogs as you approach."
+      },
+      {
+       "speaker": "narration",
+       "text": "You cannot get through without a fight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "shared_shore",
+   "source": "arena21_interlude",
+   "destination": "act3_shore_1",
+   "stills": [
+    {
+     "image": "route-shared-shore-arena21-interlude-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The shore camp sits near the tide pools."
+      }
+     ]
+    },
+    {
+     "image": "route-shared-shore-arena21-interlude-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Young beasts begin moving toward the tents, with a caster following them."
+      },
+      {
+       "speaker": "narration",
+       "text": "You meet them before they reach camp."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "shared_shore",
+   "source": "act3_shore_1",
+   "destination": "act3_shore_fish",
+   "stills": [
+    {
+     "image": "route-shared-shore-act3-shore-1-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You walk around the back of camp to check the dunes."
+      }
+     ]
+    },
+    {
+     "image": "route-shared-shore-act3-shore-1-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Sand moves in long ripples toward the tents."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "shared_shore",
+   "source": "act3_shore_fish",
+   "destination": "act3_shore_2",
+   "stills": [
+    {
+     "image": "route-shared-shore-act3-shore-fish-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You follow the shore past the dunes."
+      }
+     ]
+    },
+    {
+     "image": "route-shared-shore-act3-shore-fish-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "At the broken pier, a stalker and two young beasts occupy the approach to the camp."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "shared_shore",
+   "source": "act3_shore_2",
+   "destination": "act3_shore_3",
+   "stills": [
+    {
+     "image": "route-shared-shore-act3-shore-2-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You hear movement along the beach and turn back toward the tents."
+      }
+     ]
+    },
+    {
+     "image": "route-shared-shore-act3-shore-2-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A brood mother approaches with her young."
+      },
+      {
+       "speaker": "narration",
+       "text": "You move out to meet her."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "shared_shore",
+   "source": "act3_shore_3",
+   "destination": "arena22",
+   "stills": [
+    {
+     "image": "route-shared-shore-act3-shore-3-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The sand trembles beneath the camp."
+      },
+      {
+       "speaker": "narration",
+       "text": "Creatures that have been resting on the rocks rise and head inland."
+      }
+     ]
+    },
+    {
+     "image": "route-shared-shore-act3-shore-3-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You leave the camp to see where they are going."
+      }
+     ]
+    },
+    {
+     "image": "route-wallroad.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna crowd the wall road ahead."
+      },
+      {
+       "speaker": "narration",
+       "text": "A creature swoops over the dogs as you approach."
+      },
+      {
+       "speaker": "narration",
+       "text": "You cannot get through without a fight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "survivor",
+   "source": "arena21_interlude",
+   "destination": "act3_out_1",
+   "stills": [
+    {
+     "image": "route-survivor-arena21-interlude-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You leave the city through the outer wall and follow the northern road."
+      }
+     ]
+    },
+    {
+     "image": "route-survivor-arena21-interlude-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna move into the road ahead, cutting off your way out."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "survivor",
+   "source": "act3_out_1",
+   "destination": "act3_out_fish",
+   "stills": [
+    {
+     "image": "route-survivor-act3-out-1-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "The road leads down to a dry riverbed."
+      }
+     ]
+    },
+    {
+     "image": "route-survivor-act3-out-1-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "As you cross, something swims through the sand and pups gather along the bank."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "survivor",
+   "source": "act3_out_fish",
+   "destination": "act3_out_2",
+   "stills": [
+    {
+     "image": "route-survivor-act3-out-fish-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Beyond the riverbed the road drops into a quarry."
+      }
+     ]
+    },
+    {
+     "image": "route-survivor-act3-out-fish-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A brute occupies the far ramp, and a stalker moves along the rim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "survivor",
+   "source": "act3_out_2",
+   "destination": "act3_out_3",
+   "stills": [
+    {
+     "image": "route-survivor-act3-out-2-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You climb out of the quarry toward the far ridge."
+      }
+     ]
+    },
+    {
+     "image": "route-survivor-act3-out-2-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "A gold-and-black creature stands on the path to the north."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "route": "survivor",
+   "source": "act3_out_3",
+   "destination": "arena22",
+   "stills": [
+    {
+     "image": "route-survivor-act3-out-3-1.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "From the far ridge you feel a tremor through your boots."
+      },
+      {
+       "speaker": "narration",
+       "text": "The fauna turn south toward the city."
+      }
+     ]
+    },
+    {
+     "image": "route-survivor-act3-out-3-2.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "You follow them back to see what has changed."
+      }
+     ]
+    },
+    {
+     "image": "route-wallroad.webp",
+     "lines": [
+      {
+       "speaker": "narration",
+       "text": "Fauna crowd the wall road ahead."
+      },
+      {
+       "speaker": "narration",
+       "text": "A creature swoops over the dogs as you approach."
+      },
+      {
+       "speaker": "narration",
+       "text": "You cannot get through without a fight."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "optional_cards": [
+  {
+   "id": "pim_leaves",
+   "when": "pre.pim == 1 and post.pim == 0 and post.brutality >= 5",
+   "enabled_by_default": false,
+   "still": {
+    "image": "card-pim-leaves.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You turn to check behind you."
+     },
+     {
+      "speaker": "narration",
+      "text": "Pim is no longer there."
+     }
+    ]
+   }
+  },
+  {
+   "id": "convoy_lost",
+   "when": "pre.evacuees > 0 and post.evacuees == 0",
+   "enabled_by_default": false,
+   "still": {
+    "image": "card-convoy-lost.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "You listen for the convoy along the road."
+     },
+     {
+      "speaker": "narration",
+      "text": "No voices answer."
+     }
+    ]
+   }
+  },
+  {
+   "id": "holdouts_broken",
+   "when": "pre.remnant > 0 and post.remnant == 0",
+   "enabled_by_default": false,
+   "still": {
+    "image": "card-holdouts-broken.webp",
+    "lines": [
+     {
+      "speaker": "narration",
+      "text": "The Holdouts’ line has broken."
+     },
+     {
+      "speaker": "narration",
+      "text": "There is no one left to relieve you."
+     }
+    ]
+   }
+  }
+ ]
+}

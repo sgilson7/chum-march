@@ -1,0 +1,443 @@
+{
+ "entities": [
+  {
+   "id": "colony",
+   "name": "the colony",
+   "aliases": [],
+   "kind": "place",
+   "from": "arena1",
+   "alive_if": "true",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "id": "wall",
+   "name": "the wall",
+   "aliases": [],
+   "kind": "place",
+   "from": "arena1",
+   "alive_if": "true",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "id": "defence",
+   "name": "Defence Force",
+   "aliases": [],
+   "kind": "faction",
+   "from": "arena1",
+   "alive_if": "true",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "id": "fauna",
+   "name": "the fauna",
+   "aliases": [],
+   "kind": "creatures",
+   "from": "arena1",
+   "alive_if": "true",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "id": "tool",
+   "name": "the utility tool",
+   "aliases": [],
+   "kind": "object",
+   "from": "arena1",
+   "alive_if": "true",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "id": "hero",
+   "name": "the hero",
+   "aliases": [],
+   "kind": "person",
+   "from": "arena1",
+   "alive_if": "true",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "id": "light_keeper",
+   "name": "Light Keeper",
+   "aliases": [
+    "Keeper"
+   ],
+   "kind": "creature",
+   "from": "",
+   "alive_if": "true",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "id": "dell",
+   "name": "Dell Okafor",
+   "aliases": [
+    "Dell",
+    "Okafor"
+   ],
+   "kind": "person",
+   "from": "arena1",
+   "alive_if": "evacuees >= 1",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "id": "halvard",
+   "name": "Captain Ree Halvard",
+   "aliases": [
+    "Halvard",
+    "Captain Halvard",
+    "Ree"
+   ],
+   "kind": "person",
+   "from": "arena4",
+   "alive_if": "lean <= 3",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "id": "tamsin",
+   "name": "Tamsin Vey",
+   "aliases": [
+    "Tamsin",
+    "Vey"
+   ],
+   "kind": "person",
+   "from": "arena5",
+   "alive_if": "lean >= 1",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "id": "pim",
+   "name": "Pim",
+   "aliases": [],
+   "kind": "person",
+   "from": "arena5",
+   "alive_if": "brutality <= 4",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "id": "convoy",
+   "name": "The Convoy",
+   "aliases": [
+    "convoy"
+   ],
+   "kind": "faction",
+   "from": "arena2",
+   "alive_if": "evacuees >= 1",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "id": "remnant",
+   "name": "The Holdouts",
+   "aliases": [
+    "Holdouts"
+   ],
+   "kind": "faction",
+   "from": "arena4",
+   "alive_if": "remnant >= 1",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "id": "swarm_mother",
+   "name": "the swarm's mother",
+   "aliases": [],
+   "kind": "fauna",
+   "from": "arena22",
+   "alive_if": "true",
+   "accepted": "2026-12-02-act-four-build"
+  }
+ ],
+ "facts": [
+  {
+   "entity": "colony",
+   "attr": "what",
+   "value": "a forward colony for the rest of humanity, on an Earth-like planet, stable until the invasion (ST-Q16)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "colony",
+   "attr": "city",
+   "value": "one city, about the size of Seattle, about a million people living ordinary modern lives (grocery stores and the like) in an alien setting; unnamed (ST-Q17)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "wall",
+   "attr": "what",
+   "value": "a big wall surrounds the city; by the prologue the creatures are inside it (ST-Q18)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "defence",
+   "attr": "history",
+   "value": "kept the colony safe and held off earlier incursions; at the start it is overrun and essentially defeated, and the city is going to fall (ST-Q19)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "fauna",
+   "attr": "what",
+   "value": "the planet's native creatures, the monsters: brightly coloured, long-limbed, resistant to most conventional weapons (ST-Q20)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "fauna",
+   "attr": "field",
+   "value": "they carry a field that slows anything moving too fast near them, so bullets are stopped and everyone fights hand to hand with blades; no guns (ST-Q21)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "colony",
+   "attr": "training",
+   "value": "everyone gets basic training to protect themselves and by the hero's age has trained with weapons tuned to hurt the fauna and not humans (ST-Q22)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "tool",
+   "attr": "what",
+   "value": "nearly everyone carries one: a glowing tool with an axe, a pick and a blade, for work, emergencies and creatures; the hero's main weapon (ST-Q23)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "hero",
+   "attr": "who",
+   "value": "an ordinary person who grew up in the colony, not a soldier; unnamed, and no writer may invent a name (ST-Q24)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "colony",
+   "attr": "opening",
+   "value": "the story opens as the creatures spill into the city and the hero evacuates; the prologue teaches the fight (ST-Q25)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "colony",
+   "attr": "shape",
+   "value": "the missions move through the city as it gets worse; the hero fights off the invasion or fails; endings include leaving the colony, staying to clear the monsters, and outcomes the agents find (ST-Q26)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "fauna",
+   "attr": "first",
+   "value": "the first fauna the hero meets are small and dog-like: they circle at a distance, then dart in to bite (ST-Q27)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "light_keeper",
+   "attr": "what",
+   "value": "the boss of the last mission, Arena 21, the lamp room; kneels when beaten and dies only by its finisher; nothing else is known (ST-Q28)",
+   "from": "",
+   "accepted": "2026-11-23-canon-seed"
+  },
+  {
+   "entity": "dell",
+   "attr": "what",
+   "value": "The hero's older neighbour, who ran the corner grocery. Not a fighter; organises the people from the hero's block into a group that moves out together (ST-Q44)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "dell",
+   "attr": "voice",
+   "value": "Practical and warm, counts heads out loud, talks about stock and shelves as if the store were still open (ST-Q44)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "dell",
+   "attr": "leaves",
+   "value": "dell present if evacuees >= 1 (dies offscreen when evacuees reaches 0, which is final). After arena12: dell present only if evacuees >= 1 and went == 1; if went == 0 Dell leaves the story with the convoy (ST-Q44, ST-Q69)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "halvard",
+   "attr": "what",
+   "value": "An officer of the defence who survived its collapse. Leads what is left of it and believes the fauna learned the wall because the colony let them live (ST-Q45)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "halvard",
+   "attr": "voice",
+   "value": "Short, tired orders; never raises her voice; treats every spared creature as one that will come back (ST-Q45)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "halvard",
+   "attr": "leaves",
+   "value": "halvard present (from arena4) if lean <= 3; lean 4 is final, so turning away is permanent. Dies in the arena20 scene if remnant == 0 then; after arena20 halvard present only if lean <= 3 and remnant >= 1 (ST-Q45, ST-Q69)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "tamsin",
+   "attr": "what",
+   "value": "A basic-training instructor who taught the hero's class and studied how the fauna behave. Thinks the creatures that are spared stop coming back, and that killing all of them feeds the swarm (ST-Q46)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "tamsin",
+   "attr": "voice",
+   "value": "Calm, curious, a teacher's patience; admits when she is guessing, which is often (ST-Q46)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "tamsin",
+   "attr": "leaves",
+   "value": "tamsin present (from arena5) if lean >= 1. Leaves the city alone when lean reaches 0, which is final. Is lost at arena15 if fight.won == 0 in that fight and lean <= 1; that scene then sets lean to 0, so she stays absent (ST-Q46, ST-Q69)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "pim",
+   "attr": "what",
+   "value": "A boy of about twelve, separated from his family, who has had the basic training but never used it. Copies what the hero does (ST-Q47)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "pim",
+   "attr": "voice",
+   "value": "Asks too many questions, repeats the hero's words back, gets quiet after hard fights (ST-Q47)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "pim",
+   "attr": "leaves",
+   "value": "pim present (from arena6) if pim == 1. pim is set to 1 only in the arena5 scene; set to 0 if the hero sends him with the convoy in the arena12 scene, or when brutality reaches 5 (he runs). Since brutality never falls and nothing sets pim to 1 again, both exits are permanent (ST-Q47, ST-Q69)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "convoy",
+   "attr": "what",
+   "value": "The civilians trying to get out of the city: grocers, clerks, families, carrying their tools. They move behind the hero toward the shore (ST-Q48)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "convoy",
+   "attr": "voice",
+   "value": "Many voices at once, frightened, arguing over whether to wait for stragglers (ST-Q48)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "convoy",
+   "attr": "leaves",
+   "value": "convoy present if evacuees >= 1. Destroyed when evacuees reaches 0, which is final; otherwise reaches the shore and its fate is settled by the ending (ST-Q48, ST-Q69)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "remnant",
+   "attr": "what",
+   "value": "Halvard's remaining defence and the volunteers who joined them: people who will not leave and mean to take the city back street by street (ST-Q49)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "remnant",
+   "attr": "voice",
+   "value": "Hard, proud, close-knit; they share food only with people who fought (ST-Q49)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "remnant",
+   "attr": "leaves",
+   "value": "remnant present if remnant >= 1. Broken when remnant reaches 0, which is final; otherwise either clears the city or retreats behind the inner wall, by ending (ST-Q49, ST-Q69)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "colony",
+   "attr": "places",
+   "value": "the city has a shore with docks, and an inner wall as well as the outer wall (ST-Q58)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "light_keeper",
+   "attr": "where",
+   "value": "the lamp room is at the top of a beacon on the shore (ST-Q59)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "light_keeper",
+   "attr": "reading",
+   "value": "act four may explain it (ST-Q84 C); the explanation is drafted in round 4 and is canon only once Sam accepts it. Until a character learns it, characters guess and their guesses differ (Tamsin and Halvard each have one); act two's endings say nothing about it",
+   "from": "",
+   "accepted": "2026-12-02-act-four-build"
+  },
+  {
+   "entity": "hero",
+   "attr": "address",
+   "value": "characters address the hero only as \"you\" (ST-Q60)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "colony",
+   "attr": "off_world",
+   "value": "whether there is a way off the planet stays open: endings say leaving the city and no more (ST-Q61)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "tamsin",
+   "attr": "believes",
+   "value": "spared fauna stop coming back; this is her belief and play never settles it (ST-Q62)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "pim",
+   "attr": "fate",
+   "value": "Pim can leave the story but cannot die (ST-Q67)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "fauna",
+   "attr": "labels",
+   "value": "characters may say the enemy labels (pup, dog, caster, warden, stalker, drifter, hush and the rest) as plain words (ST-Q66)",
+   "from": "",
+   "accepted": "2026-11-23-round1-cast"
+  },
+  {
+   "entity": "swarm_mother",
+   "attr": "what",
+   "value": "a huge, old fauna under the centre of the city; its field is the strongest anyone has felt, and the creatures over the wall were moving toward it; it surfaces through the streets to fight; beating it does not say why they came (ST-Q83 A)",
+   "from": "arena22",
+   "accepted": "2026-12-02-act-four-build"
+  },
+  {
+   "entity": "swarm_mother",
+   "attr": "fight",
+   "value": "the boss of the last mission, Arena 30, under the centre of the city: three phases with a wave of fauna between each (ST-Q83 A, ST-Q86 A)",
+   "from": "arena22",
+   "accepted": "2026-12-02-act-four-build"
+  },
+  {
+   "entity": "fauna",
+   "attr": "new",
+   "value": "two kinds first met in act four: the drifter hovers about head height and swoops to bite, and any hit in the air drops it; the hush does not attack, slows anything fast near it and steadies the fauna beside it, and flees when approached (ST-Q85 A)",
+   "from": "arena22",
+   "accepted": "2026-12-02-act-four-build"
+  }
+ ],
+ "words": []
+}

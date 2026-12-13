@@ -1,0 +1,40 @@
+{
+ "_about": "T57: the pause card's Moves screen. Each move below is shown with its name (text moves.name.<id>), its presses for the device in use (glyphs.json), a line about it (moves.about.<id>) and a looping video, web/moves/<id>.webm. The named strings are not listed here: the screen takes them from combat.json (combos, air_combos and each weapon's combos), so a new string shows up by itself. covers: the moves of combat.json this entry shows; every move there is covered by an entry or is a string's finisher (crates/core/tests/moves.rs). drill: the training drill whose steps the video's demo plays (tools/move_videos.py records it). A ground string's demo presses its own presses in string_scene; an air string's plays its drill in air_string_drills.",
+ "groups": ["ground", "air", "grab", "strings", "air_strings"],
+ "moves": [
+  {"id": "light", "group": "ground", "keys": ["light", "light", "light", "light"], "covers": ["light_1", "light_2", "light_3", "light_4"], "drill": "drill_lights"},
+  {"id": "heavy", "group": "ground", "keys": ["heavy", "heavy", "heavy"], "covers": ["heavy_1", "heavy_2", "heavy_3"], "drill": "drill_heavies"},
+  {"id": "launcher", "group": "ground", "keys": ["light", "launcher"], "covers": ["launcher"], "drill": "drill_launch"},
+  {"id": "whirl", "group": "ground", "keys": ["whirl"], "covers": ["whirl", "air_whirl"], "drill": "drill_whirl"},
+  {"id": "dash", "group": "ground", "keys": ["dash"], "covers": ["dash"], "drill": "drill_dash"},
+  {"id": "kick", "group": "ground", "keys": ["kick"], "covers": ["kick"], "drill": "drill_kick"},
+  {"id": "parry", "group": "ground", "keys": ["parry"], "covers": ["parry", "riposte"], "drill": "drill_parry"},
+  {"id": "missile", "group": "ground", "keys": ["missile"], "covers": [], "drill": "drill_missile"},
+  {"id": "air_light", "group": "air", "keys": ["jump", "air_light", "air_light", "air_light"], "covers": ["air_light", "air_light_2", "air_light_3"], "drill": "drill_air_string"},
+  {"id": "air_heavy", "group": "air", "keys": ["jump", "air_light", "air_heavy", "air_heavy"], "covers": ["air_heavy", "air_heavy_2"], "drill": "drill_air_heavy"},
+  {"id": "air_lift", "group": "air", "keys": ["jump", "air_light", "air_lift"], "covers": ["air_lift"], "drill": "drill_updraft"},
+  {"id": "air_slam", "group": "air", "keys": ["jump", "air_light", "slam"], "covers": ["air_slam"], "drill": "drill_air_slam"},
+  {"id": "air_kick", "group": "air", "keys": ["jump", "air_kick"], "covers": ["air_kick"], "drill": "drill_air_kick"},
+  {"id": "dive", "group": "air", "keys": ["jump", "dive"], "covers": ["dive"], "drill": "drill_dive"},
+  {"id": "grab", "group": "grab", "keys": ["grab"], "covers": [], "drill": "drill_grab_tap"},
+  {"id": "toss", "group": "grab", "keys": ["grab", "toss"], "covers": [], "drill": "drill_grab_toss"},
+  {"id": "slam_throw", "group": "grab", "keys": ["grab", "slam_throw"], "covers": [], "drill": "drill_grab_slam"},
+  {"id": "toss_up", "group": "grab", "keys": ["grab", "toss_up"], "covers": [], "drill": "drill_grab_up"},
+  {"id": "throw_lockout", "group": "grab", "keys": ["grab", "toss", "dash", "grab", "slam_throw"], "covers": [], "drill": "drill_lockout"},
+  {"id": "beast_suplex", "group": "grab", "keys": ["grab", "toss_up", "jump", "air_lift", "air_light", "air_light", "grab"], "covers": [], "drill": "drill_beast_suplex"}
+ ],
+ "string_scene": "drill_first",
+ "air_string_drills": {"meteor": "drill_meteor", "suplex": "drill_suplex", "waterspout": "drill_waterspout"},
+ "tail_ticks": 50,
+ "camera": {"distance_mm": 3800, "side_mm": 0, "height_mm": 900, "fov_deg": 55, "lock_lean_pct": 35},
+ "camera_yaw_deg": 70,
+ "_filmed_with": "T83: the moves and air strings each weapon has its own video of, web/moves/<weapon>-<id>.webm, recorded by tools/move_videos.py with that weapon in hand. The Moves screen shows the worn weapon's own video of a move when it is listed here, else the tool's. video_most_kb: the most one video may weigh, the recorder's cap (crates/core/tests/select.rs holds every video to it).",
+ "filmed_with": {
+  "gaff": ["light", "heavy", "launcher", "whirl", "dash", "kick", "parry", "dive", "grab", "toss", "slam_throw", "toss_up", "throw_lockout", "beast_suplex"],
+  "knives": ["light", "heavy", "launcher", "whirl", "dash", "kick", "parry", "air_light", "air_heavy", "air_lift", "air_slam", "air_kick", "dive", "grab", "toss", "slam_throw", "toss_up", "throw_lockout", "beast_suplex", "meteor", "suplex", "waterspout"],
+  "pike": ["light", "heavy", "launcher", "whirl", "dash", "kick", "parry", "air_light", "air_heavy", "air_lift", "air_slam", "air_kick", "dive", "grab", "toss", "slam_throw", "toss_up", "throw_lockout", "beast_suplex", "meteor", "suplex", "waterspout"],
+  "staff": ["light", "heavy", "launcher", "whirl", "dash", "kick", "parry", "air_light", "air_heavy", "air_lift", "air_slam", "air_kick", "dive", "grab", "toss", "slam_throw", "toss_up", "throw_lockout", "beast_suplex", "meteor", "suplex", "waterspout"]
+ },
+ "video_most_kb": 240,
+ "_camera": "The demo's camera: the fight camera (look.json) closer in and turned camera_yaw_deg round from behind the hero, so the hero, the swing and the dummy fill the video side on."
+}

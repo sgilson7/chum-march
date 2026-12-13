@@ -1,0 +1,28 @@
+{
+ "_note": "Chum March (online, PLAN 7.1, T4): how a party of two to four heroes plays a level. back_pct: the share of full health a fallen hero comes back with at the next gate (CM-Q23). retry_ticks: the wait after a lost level before the party starts again from its checkpoint (CM-Q24). spread_mm: how far apart the heroes stand as a section begins. seat_rgb: each seat's colour, the ring under its hero (seat 0 first).",
+ "back_pct": 34,
+ "retry_ticks": 180,
+ "spread_mm": 1500,
+ "seat_rgb": [
+  [
+   79,
+   209,
+   224
+  ],
+  [
+   245,
+   185,
+   66
+  ],
+  [
+   196,
+   155,
+   255
+  ],
+  [
+   126,
+   224,
+   160
+  ]
+ ]
+}

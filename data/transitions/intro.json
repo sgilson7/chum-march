@@ -1,0 +1,113 @@
+{
+ "_about": "T74: the lines of each arena's introduction (indexes into its lines in data/arenas.json) that repeat the cutscene's arrival, dropped when the arena is reached through a cutscene (the kit's rule: keep the gameplay instruction, drop the repeated place line). Kept whole: arena2 and arena3 (their first line brings in the colonist and the guard who speak next), arena18 (its first line has the drifter the arrival leaves out), arena21 and arena30 (the first line names the keeper of the lamp and the swarm's mother), and in act three light_1, light_3, clear_1 to clear_3, ferry_1, shore_1 to shore_3, whose first line carries story or a referent the next line needs. Each is a worklist row for Sam (R74.3).",
+ "drop": {
+  "arena4": [
+   0
+  ],
+  "arena5": [
+   0
+  ],
+  "arena6": [
+   0
+  ],
+  "arena7": [
+   0
+  ],
+  "arena8": [
+   0
+  ],
+  "arena9": [
+   0
+  ],
+  "arena10": [
+   0
+  ],
+  "arena11": [
+   0
+  ],
+  "arena12": [
+   0
+  ],
+  "arena13": [
+   0
+  ],
+  "arena14": [
+   0
+  ],
+  "arena15": [
+   0
+  ],
+  "arena16": [
+   0
+  ],
+  "arena17": [
+   0
+  ],
+  "arena19": [
+   0
+  ],
+  "arena20": [
+   0
+  ],
+  "arena23": [
+   0
+  ],
+  "arena24": [
+   0
+  ],
+  "arena25": [
+   0
+  ],
+  "arena26": [
+   0
+  ],
+  "arena27": [
+   0
+  ],
+  "arena28": [
+   0
+  ],
+  "arena29": [
+   0
+  ],
+  "act3_light_fish": [
+   0
+  ],
+  "act3_light_2": [
+   0
+  ],
+  "act3_hollow_1": [
+   0
+  ],
+  "act3_hollow_2": [
+   0
+  ],
+  "act3_hollow_3": [
+   0
+  ],
+  "act3_ferry_2": [
+   0
+  ],
+  "act3_ferry_fish": [
+   0
+  ],
+  "act3_ferry_3": [
+   0
+  ],
+  "act3_shore_fish": [
+   0
+  ],
+  "act3_out_1": [
+   0
+  ],
+  "act3_out_fish": [
+   0
+  ],
+  "act3_out_2": [
+   0
+  ],
+  "act3_out_3": [
+   0
+  ]
+ }
+}

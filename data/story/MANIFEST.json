@@ -1,0 +1,13 @@
+{
+ "from": "story-lab",
+ "commit": "8d993f5",
+ "playthroughs": 1000,
+ "seed": 1,
+ "sha256": {
+  "actions.json": "3f23f92f0fd2234752c7cdc728b3f3ebee9f72c759d468d6cff06327726f167f",
+  "canon.json": "2203e3ac2208b6e60a7b95ffd632e3b660cf0c8de600f5d653809852aa588f9c",
+  "playthroughs.json": "893302cbb694bc9d2828cdf7a3f3c37b2acec2d6df8b0f4ca451dcfa892af518",
+  "story.json": "428c93cfe65fcda6b7fcabc6980339fd66c666007a6a90fcb51b668f18a6332b",
+  "../act3_text.json": "9bfe3580981b98fe6fe8cc720eb257851905a8e6d35f949a5e7ea87ad44d04fc"
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "_about": "PLAN step 2 (S5; G28 to G35; CM-Q3): each level, a route of fights in sections. A section is fought on one of Chum May Cry's round floors (floor: an arena id in arenas.json, for its sky, fog and backdrop); its gate leads to the next section's floor. Waves are Chum May Cry's spawn lists; each arrives on its trigger: entered (the section begins), fallen (the last body of that wave falls) or reached (the hero comes within within_mm of x_mm, z_mm). Beats are Chum May Cry's tutorial beats. Objectives have a kind (escort, keep, turn), their numbers and their words (keys into text.json). won lists what must be done. Distances in mm, times in ticks (60 a second). Counts are first guesses to tune (PLAN 2.3). strike (PLAN 3.2): the rule the level adds to every body's tree at rule_at (after stunned and airborne), so a body goes for one of the people or the door when it is nearer than the hero, and strikes it from within reach_mm once every every_ticks for damage. meter (PLAN 3.4): the live meter's steps in a level, highest first, with their floors, its top, and the share of damage hits deal on the top step; it fills and drains as Chum May Cry's does (style.json). experience (PLAN 3.5): each kill is worth its kind's worth times the percent of the meter's step when it lands. rating (PLAN 3.6): the mean step of the level's kills (C 1 to S 4, times 100) against the bounds, highest first, and the bonus each rating adds.",
+ "levels": [
+  {
+   "id": "floodgate",
+   "title": "floodgate.title",
+   "attackers": 3,
+   "strike": {
+    "reach_mm": 1200,
+    "every_ticks": 60,
+    "damage": 10,
+    "rule_at": 2,
+    "rule": {
+     "if": [
+      "mark_nearer"
+     ],
+     "do": "strike_mark"
+    }
+   },
+   "meter": {
+    "steps": [
+     [
+      "S",
+      300
+     ],
+     [
+      "A",
+      200
+     ],
+     [
+      "B",
+      100
+     ],
+     [
+      "C",
+      0
+     ]
+    ],
+    "max": 400,
+    "top_damage_pct": 150
+   },
+   "experience": {
+    "worth": {
+     "pup": 10,
+     "dog": 20,
+     "large_dog": 40,
+     "caster": 30,
+     "brute": 40,
+     "alpha_dog": 150
+    },
+    "step_pct": {
+     "C": 100,
+     "B": 150,
+     "A": 200,
+     "S": 400
+    }
+   },
+   "rating": {
+    "bounds": [
+     [
+      "S",
+      325
+     ],
+     [
+      "A",
+      250
+     ],
+     [
+      "B",
+      175
+     ],
+     [
+      "C",
+      0
+     ]
+    ],
+    "bonus": {
+     "S": 2000,
+     "A": 1000,
+     "B": 500,
+     "C": 0
+    }
+   },
+   "sections": [
+    {
+     "id": "slope",
+     "title": "floodgate.slope",
+     "floor": "arena1",
+     "enter": [
+      0,
+      9000
+     ],
+     "waves": [
+      {
+       "id": "w1",
+       "when": {
+        "entered": true
+       },
+       "spawn": [
+        {
+         "kind": "pup",
+         "x_mm": 0,
+         "z_mm": -9000,
+         "tree": ""
+        },
+        {
+         "kind": "pup",
+         "x_mm": 4000,
+         "z_mm": -8000,
+         "tree": ""
+        },
+        {
+         "kind": "pup",
+         "x_mm": -4000,
+         "z_mm": -8000,
+         "tree": ""
+        }
+       ],
+       "beats": [
+        {
+         "id": "fg.light",
+         "action": "light",
+         "trigger": "start"
+        },
+        {
+         "id": "fg.heavy",
+         "action": "heavy",
+         "trigger": "ready"
+        }
+       ]
+      },
+      {
+       "id": "w2",
+       "when": {
+        "fallen": "w1"
+       },
+       "spawn": [
+        {
+         "kind": "dog",
+         "x_mm": 0,
+         "z_mm": -9000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": 7000,
+         "z_mm": -4000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": -7000,
+         "z_mm": -4000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": 0,
+         "z_mm": 9000,
+         "tree": ""
+        }
+       ],
+       "beats": [
+        {
+         "id": "fg.parry",
+         "action": "parry",
+         "trigger": "dog_leaps"
+        }
+       ]
+      }
+     ],
+     "gate": {
+      "id": "gate1",
+      "at": [
+       0,
+       -10000
+      ],
+      "opens": {
+       "waves": [
+        "w2"
+       ],
+       "objectives": []
+      }
+     },
+     "checkpoint": "cp1"
+    },
+    {
+     "id": "lane",
+     "title": "floodgate.lane",
+     "floor": "arena22",
+     "enter": [
+      0,
+      9000
+     ],
+     "waves": [
+      {
+       "id": "w3",
+       "when": {
+        "reached": [
+         0,
+         2000
+        ],
+        "within_mm": 3000
+       },
+       "spawn": [
+        {
+         "kind": "dog",
+         "x_mm": -9000,
+         "z_mm": -2000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": -9000,
+         "z_mm": 0,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": -9000,
+         "z_mm": 2000,
+         "tree": ""
+        }
+       ],
+       "beats": []
+      },
+      {
+       "id": "w4",
+       "when": {
+        "fallen": "w3"
+       },
+       "spawn": [
+        {
+         "kind": "dog",
+         "x_mm": 6000,
+         "z_mm": -6000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": -6000,
+         "z_mm": -6000,
+         "tree": ""
+        },
+        {
+         "kind": "caster",
+         "x_mm": 0,
+         "z_mm": -9000,
+         "tree": ""
+        }
+       ],
+       "beats": []
+      },
+      {
+       "id": "w5",
+       "when": {
+        "fallen": "w4"
+       },
+       "spawn": [
+        {
+         "kind": "pup",
+         "x_mm": 8000,
+         "z_mm": 0,
+         "tree": ""
+        },
+        {
+         "kind": "pup",
+         "x_mm": -8000,
+         "z_mm": 0,
+         "tree": ""
+        },
+        {
+         "kind": "pup",
+         "x_mm": 5000,
+         "z_mm": -7000,
+         "tree": ""
+        },
+        {
+         "kind": "pup",
+         "x_mm": -5000,
+         "z_mm": -7000,
+         "tree": ""
+        },
+        {
+         "kind": "large_dog",
+         "x_mm": 0,
+         "z_mm": -9000,
+         "tree": ""
+        }
+       ],
+       "beats": []
+      }
+     ],
+     "gate": {
+      "id": "gate2",
+      "at": [
+       0,
+       -10000
+      ],
+      "opens": {
+       "waves": [
+        "w5"
+       ],
+       "objectives": [
+        "people"
+       ]
+      }
+     },
+     "checkpoint": "cp2"
+    },
+    {
+     "id": "gatehouse",
+     "title": "floodgate.gatehouse",
+     "floor": "arena14",
+     "enter": [
+      0,
+      9000
+     ],
+     "waves": [
+      {
+       "id": "w6",
+       "when": {
+        "entered": true
+       },
+       "spawn": [
+        {
+         "kind": "dog",
+         "x_mm": 8000,
+         "z_mm": -3000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": -8000,
+         "z_mm": -3000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": 6000,
+         "z_mm": -8000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": -6000,
+         "z_mm": -8000,
+         "tree": ""
+        }
+       ],
+       "beats": []
+      },
+      {
+       "id": "w7",
+       "when": {
+        "fallen": "w6"
+       },
+       "spawn": [
+        {
+         "kind": "brute",
+         "x_mm": 5000,
+         "z_mm": -7000,
+         "tree": ""
+        },
+        {
+         "kind": "brute",
+         "x_mm": -5000,
+         "z_mm": -7000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": 8000,
+         "z_mm": 0,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": -8000,
+         "z_mm": 0,
+         "tree": ""
+        }
+       ],
+       "beats": []
+      },
+      {
+       "id": "w8",
+       "when": {
+        "fallen": "w7"
+       },
+       "spawn": [
+        {
+         "kind": "caster",
+         "x_mm": 7000,
+         "z_mm": -7000,
+         "tree": ""
+        },
+        {
+         "kind": "caster",
+         "x_mm": -7000,
+         "z_mm": -7000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": 8000,
+         "z_mm": 2000,
+         "tree": ""
+        },
+        {
+         "kind": "dog",
+         "x_mm": -8000,
+         "z_mm": 2000,
+         "tree": ""
+        }
+       ],
+       "beats": []
+      },
+      {
+       "id": "captain",
+       "when": {
+        "fallen": "w8"
+       },
+       "captain": true,
+       "spawn": [
+        {
+         "kind": "alpha_dog",
+         "x_mm": 0,
+         "z_mm": -9000,
+         "tree": ""
+        }
+       ],
+       "beats": []
+      }
+     ],
+     "gate": null,
+     "checkpoint": ""
+    }
+   ],
+   "objectives": [
+    {
+     "id": "people",
+     "kind": "escort",
+     "section": "lane",
+     "words": "floodgate.people",
+     "count": 8,
+     "lose_at": 3,
+     "health": 30,
+     "from": [
+      -9000,
+      6000
+     ],
+     "to": [
+      9000,
+      -6000
+     ],
+     "speed_mm_s": 700,
+     "gap_mm": 1200
+    },
+    {
+     "id": "door",
+     "kind": "keep",
+     "section": "gatehouse",
+     "words": "floodgate.door",
+     "health": 100,
+     "at": [
+      0,
+      -10000
+     ]
+    },
+    {
+     "id": "wheel",
+     "kind": "turn",
+     "section": "gatehouse",
+     "words": "floodgate.wheel",
+     "ticks": 3600,
+     "at": [
+      6000,
+      -9000
+     ]
+    }
+   ],
+   "won": {
+    "waves": [
+     "captain"
+    ],
+    "objectives": [
+     "wheel"
+    ]
+   }
+  }
+ ]
+}
